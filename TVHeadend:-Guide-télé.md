@@ -97,3 +97,144 @@ cpan[*]> install LWP::Protocol::https
   /opt/bin/make install  -- OK
 cpan[*]> quit
 </pre>
+
+# Guide télé et icônes
+
+Voir HOWTO complet à:
+* https://github.com/rocky4546/script.xmltv.tvheadend/wiki/Guide:-How-to-Setup-XMLTV-for-TVHeadEnd
+* https://tvheadend.org/boards/4/topics/10322
+
+## tvlistings.zap2it.com
+Se créer un compte à:
+* https://tvlistings.zap2it.com/?aid=gapzap
+
+Se créer une liste de favoris correspondant à nos chaînes télé captées via notre antenne (ceci permet de réduire le téléchargement et réduit l'impact au site web):
+<br>[[File:tvlisting.zap2it-favoris.png|800px]]
+
+## zap2xml: Synology
+### Installation des dépendances
+Redémarrer <tt>tvheadend</tt>:
+<pre>
+$ sudo synoservice --start pkgctl-tvheadend
+</pre>
+Réexécuter la configuration CPAN pour l'utilisateur <tt>sc-tvheadend</tt>:
+<pre>
+$ sudo su -s /bin/bash sc-tvheadend -c 'PATH=$PATH:/opt/bin cpan'
+
+Would you like to configure as much as possible automatically? [yes]
+
+What approach do you want?  (Choose 'local::lib', 'sudo' or 'manual')
+ [local::lib]
+
+local::lib is installed. You must now add the following environment variables
+to your shell configuration files (or registry, if you are on Windows) and
+then restart your command line shell and CPAN before installing modules:
+
+PATH="/var/packages/tvheadend/target/perl5/bin${PATH:+:${PATH}}"; export PATH;
+PERL5LIB="/var/packages/tvheadend/target/perl5/lib/perl5${PERL5LIB:+:${PERL5LIB}}"; export PERL5LIB;
+PERL_LOCAL_LIB_ROOT="/var/packages/tvheadend/target/perl5${PERL_LOCAL_LIB_ROOT:+:${PERL_LOCAL_LIB_ROOT}}"; export PERL_LOCAL_LIB_ROOT;
+PERL_MB_OPT="--install_base \"/var/packages/tvheadend/target/perl5\""; export PERL_MB_OPT;
+PERL_MM_OPT="INSTALL_BASE=/var/packages/tvheadend/target/perl5"; export PERL_MM_OPT;
+
+cpan[1]> install Test::Pod
+cpan[2]> install JSON
+cpan[3]> install LWP::Protocol::https
+cpan[4]> quit
+</pre>
+Télécharger le script perl <tt>zap2xml.pl</tt> et le déposer dans le compte <tt>sc-tvheadend</tt> à partir du site:
+* http://zap2xml.awardspace.info/
+* zap2xml@gmail.com
+'''NOTE:''' L'adresse exacte de téléchargement varie en fonction des révisions
+<pre>
+$ sudo curl -o ~sc-tvheadend/bin/zap2xml.pl http://phatic.ml/?h=1gvu9iy
+$ sudo chmod 0755 ~sc-tvheadend/bin/zap2xml.pl
+$ sudo chown sc-tvheadend:tvheadend ~sc-tvheadend/bin/zap2xml.pl
+</pre>
+
+Créer le répertoire ~sc-tvheadend/.xmltv:
+<pre>
+$ sudo mkdir --mode=0755 ~sc-tvheadend/.xmltv ~sc-tvheadend/cache
+$ sudo chown sc-tvheadend:tvheadend ~sc-tvheadend/.xmltv ~sc-tvheadend/cache
+</pre>
+
+Créer un script d'exécution <tt>~sc-tvheadend/bin/zap2xml.sh</tt> afin d'acquérir l'environnement Perl et de télécharger 15 jours de guide télé:
+* On télécharge 15 jours dans le but que Kodi soit toujour en mesure d'avoir accès à 14 jours pleins d'information dans le guide horaire
+<pre>
+#!/bin/sh
+
+PATH="/var/packages/tvheadend/target/perl5/bin${PATH:+:${PATH}}"; export PATH;
+PERL5LIB="/var/packages/tvheadend/target/perl5/lib/perl5${PERL5LIB:+:${PERL5LIB}}"; export PERL5LIB;
+PERL_LOCAL_LIB_ROOT="/var/packages/tvheadend/target/perl5${PERL_LOCAL_LIB_ROOT:+:${PERL_LOCAL_LIB_ROOT}}"; export PERL_LOCAL_LIB_ROOT;
+PERL_MB_OPT="--install_base \"/var/packages/tvheadend/target/perl5\""; export PERL_MB_OPT;
+PERL_MM_OPT="INSTALL_BASE=/var/packages/tvheadend/target/perl5"; export PERL_MM_OPT;
+
+~/bin/zap2xml.pl -U -u th0ma7@gmail.com -p 9O08CwFAfgnUAu2O -d 15 -c ~/cache -o ~/.xmltv/tv_grab_file.xmltv -l fr -I -i ~/.xmltv 
+</pre>
+
+Ajuster les permissions du script d'exécution:
+<pre>
+$ sudo chown sc-tvheadend:tvheadend ~sc-tvheadend/bin/zap2xml.sh
+$ sudo chmod 0755 ~sc-tvheadend/bin/zap2xml.sh
+</pre>
+
+En tant qu'utilisateur <tt>sc-tvheadend</tt> faire un premier test manuel:
+<pre>$ sudo su -s /bin/bash sc-tvheadend -c '~/bin/zap2xml.sh'</pre>
+
+Créer une tâche quotidienne dans la DSM qui s'exécutera tout juste avant la tâche de mise à jour d'EPG spécifique à <tt>tvheadend</tt> (00:05 et 12:05):
+* Tâche: <tt>zap2xml</tt>
+* Utilisateur: <tt>root</tt>
+* Jours: Quotidienne
+* Début: 00:00
+* Fréquence: 12h
+[[File:synology-DSM-zap2xml-01.png|400px]]
+&nbsp;[[File:synology-DSM-zap2xml-02.png|400px]]
+&nbsp;[[File:synology-DSM-zap2xml-03.png|400px]]
+
+## TVHeadend</tt> - EPG Grabber
+
+Documentation générale:
+* https://docs.tvheadend.org/webui/config_epggrab/
+<br>Dans la section <tt>Configuration</tt> -> <tt>General</tt> -> <tt>Base</tt>:
+<br>[[File:tvheadend-Configuration-General-Base-Menu.png]]
+
+Ajuster le chemin vers les icônes pour <tt>file://usr/local/tvheadend/.xmltv/</tt>:
+<br>[[File:tvheadend-synology-icones-config-general.png]]
+
+Ajouter un nouveau "<tt>EPG Grabber Module</tt>" en téléchargeant <tt>tv-grab-file</tt> et le rendre exécutable puis recharger TVHeadend:
+<pre>
+$ sudo wget https://raw.githubusercontent.com/Rigolo/tv-grab-file/master/tv_grab_file -P /var/packages/tvheadend/target/bin
+$ sudo chown sc-tvheadend:tvheadend /var/packages/tvheadend/target/bin/tv_grab_file
+$ sudo chmod 755 /var/packages/tvheadend/target/bin/tv_grab_file
+$ sudo ln -s /var/packages/tvheadend/target/bin/tv_grab_file /usr/local/bin/tv_grab_file
+$ sudo synoservice --restart pkgctl-tvheadend
+</pre>
+
+<br>Aller dans l'interface de configuration de <tt>TVheadend</tt> dans la section "<tt>Collecteur d'EPG</tt>":
+[[File:tvheadend-CollecteurEPG-Menu.png]]
+
+Cocher les options suivantes:
+* Update channel icon (Mise à jour de l'icônes des chaines)
+* Save EPG to disk after xmltv import
+[[File:tvheadend-CollecteurEPG-Config.png]]
+
+Aller dans l'interface de configuration de <tt>TVheadend</tt> dans la section "<tt>EPG Grabber Module</tt>":
+<br>[[File:TVheadend-EPGgrabberModule.png|TVheadend-EPGgrabberModule.png]]
+
+Trouver le module nommé "<tt>tv_grab_file is a simple grabber that just read the ~/.xmltv/tv_grab_file.xmltv file</tt>":
+<br>[[File:tv_grab_file-module.png|tv_grab_file-module.png]]
+
+Cocher/activer les options suivantes:
+* Enabled: coché
+* Priority: 1
+* Channel numbers (heuristic): Only digits
+[[File:Tv_grab_file-Enabled.png|Tv_grab_file-Enabled.png]]
+
+Forcer l'exécution des "<tt>EPG Grabber Module</tt>":
+<br>[[File:Re-runInternalEPGgrabbers.png|Re-runInternalEPGgrabbers.png]]
+
+Accéder à la section <tt>Chaines</tt> et configurer chaque poste afin d'associer une "Source de l'EPG" correspondante
+* '''Synology: ''' Associer manuellement les chaînes en complétant le chemin avec le nom de l'icône correspondant au numéro de chaine <tt>.png</tt>
+[[File:tvheadend-synology-chaines-icones.png]]
+* '''Ubuntu:''' Les icônes devraient se mettre a jour automatiquement suivant un redémarrage manuel de <tt>tvheadend</tt>
+<pre>$ sudo systemctl restart tvheadend</pre>
+[[File:TVheadend-Channels-Setup.png|TVheadend-Channels-Setup.png]]
