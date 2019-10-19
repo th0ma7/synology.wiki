@@ -1,12 +1,12 @@
-Le projet consiste à être en mesure de se déconnecter des fournisseurs de cablodistribution classique.  Les requis sont:
+Le projet consiste à être en mesure de se déconnecter des fournisseurs de câblodistribution classique.  Les requis sont:
 * Capacité de visionner plusieurs postes télé via antenne HD
-* Capacité d'enregistrer en un seul dépôt commun et de visionner via plusieurs sources en simultanné
+* Capacité d'enregistrer en un seul dépôt commun et de visionner via plusieurs sources en simultané
 Pour ce faire la documentation qui suit vise à utiliser:
 * un NAS Synology à titre de serveur de streaming et d'enregistrement télé
 * périphérique(s) de capture (DVB) et/ou via IPTV
 * périphériques portables pour visionner la télé et programmer les enregistrements
 
-= Installation des dépendances =
+# Installation des dépendances
 Ajouter la source de paquets:
 * http://packages.synocommunity.com
 * https://tvheadend.org/projects/tvheadend/wiki/Download
@@ -15,13 +15,13 @@ Ajouter la source de paquets:
 
 [[File:synology-PackageCenter-SynoCommunity-AddSource.png]]
 
-== ffmpeg ==
+## ffmpeg
 Une version plus récente que celle fournie par Synology et SynoCommunity pour installation manuelle se trouve ici:
 * https://github.com/th0ma7/synology/tree/master/packages
 Installer ffmpeg:
 <br>[[File:synology-PackageCenter-ffmpeg.png|350px]]
 
-== Entware ==
+## Entware
 Le paquet Entware permet d'installer un système de paqets parallèle utilisant la ligne de commande via l'outil opkg.  Avec ce système il nous sera ensuite possible d'installer d'autres paquets autrement non-disponibles.
 
 Installer le paquet Entware:
@@ -31,7 +31,7 @@ Installer le paquet Entware:
 [[File:synology-entware-03.png|250px]]
 [[File:synology-entware-02.png|250px]]
 
-== Make ==
+## Make
 Mettre à jour la liste des paquets:
 <pre>
 $ sudo -i
@@ -61,7 +61,7 @@ This is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
 </pre>
 
-== Perl ==
+## Perl
 Installer le paquet Perl:
 <br>[[File:synology-perl-01.png|400px]]
 
@@ -114,11 +114,11 @@ cpan[*]> install LWP::Protocol::https
 cpan[*]> quit
 </pre>
 
-= Antenne =
+# Antenne
 Positionnement:
 * http://www.tvfool.com/?option=com_wrapper&Itemid=29&q=id%3d60ed26b31f5438
 
-== Balayage des fréquences (<tt>w_scan</tt> et <tt>dvbv5-scan</tt>) ==
+## Balayage des fréquences (<tt>w_scan</tt> et <tt>dvbv5-scan</tt>)
 Installer <tt>w_scan</tt>:
 <pre>$ sudo apt install w-scan</pre>
 
@@ -183,7 +183,7 @@ $ dvbv5-scan -I channel channel.conf
 $ ls -la dvb_channel.conf
 </pre>
 
-== Tester la force du signal ==
+## Tester la force du signal (`dvbv5-zap` et `femon`)
 * https://www.linuxtv.org/wiki/index.php/Testing_reception_quality
 Installer <tt>femon</tt>:
 <pre>$ sudo apt install dvb-apps</pre>
@@ -240,7 +240,7 @@ status SCVYL | signal  82% | snr   0% | ber -1 | unc 0 | FE_HAS_LOCK
 ...
 </pre>
 
-=== Postes Détectés ===
+### Postes Détectés
 Liste des canaux:
 * https://www.illicotech.com/NumOTA.html
 {| class="wikitable sortable"
@@ -292,24 +292,20 @@ Liste des canaux:
 | 62.1 || CJNTDT || CJNT || CityTV || 683000000 || <font color=green>91-92%</font> || Strength: <font color=darkorange>57-58%</font><br>Quality (SNR): <font color=green>79-80%</font> || <font color=green>87%</font> || <font color=red>FAIL</font>
 |}
 
-=== Configuration ===
-La configuration qui suit peut être copiée pour utilisation de balayage par TVheadend:
-<br>'''Synology:'''
+### Configuration
+La configuration qui suit peut être copiée pour utilisation de balayage par TVheadend.  Le nom du fichier destination (`$DEST`) peut être ajusté en fonction de votre localisation.  À noter qu'il est essentiel d'effectuer un déconnexion/reconnexion de l'interface d'administration afin que les modifications prennent effet!
+
 * https://github.com/SynoCommunity/spksrc/issues/3705
-<pre>
-$ sudo cp -p dvb_channel.conf /volume1/@appstore/tvheadend/share/tvheadend/data/dvb-scan/atsc/ca-QC-saint-jean-sur-richelieu
-OU (c'est le même endroit)
-$ sudo cp -p dvb_channel.conf /usr/local/tvheadend/share/tvheadend/data/dvb-scan/atsc/ca-QC-saint-jean-sur-richelieu
-$ sudo chmod 0644 /volume1/@appstore/tvheadend/share/tvheadend/data/dvb-scan/atsc/ca-QC-saint-jean-sur-richelieu
-$ sudo chown sc-tvheadend:tvheadend /volume1/@appstore/tvheadend/share/tvheadend/data/dvb-scan/atsc/ca-QC-saint-jean-sur-richelieu
-</pre>
-Faire ensuite faire un logout/login de l'interface web sinon ca ne s'affiche pas!
+```
+$ export DEST="ca-QC-saint-jean-sur-richelieu"
+$ sudo cp -p dvb_channel.conf /volume1/@appstore/tvheadend/share/tvheadend/data/dvb-scan/atsc/$DEST
+OU (même endroit!)
+$ sudo cp -p dvb_channel.conf /usr/local/tvheadend/share/tvheadend/data/dvb-scan/atsc/$DEST
+$ sudo chmod 0644 /volume1/@appstore/tvheadend/share/tvheadend/data/dvb-scan/atsc/$DEST
+$ sudo chown sc-tvheadend:tvheadend /volume1/@appstore/tvheadend/share/tvheadend/data/dvb-scan/atsc/$DEST
+```
 
-<br>'''Ubuntu:'''
-<pre>$ sudo cp -p dvb_channel.conf /usr/share/tvheadend/data/dvb-scan/atsc/ca-QC-saint-jean-sur-richelieu</pre>
-
-<br>'''Commun:'''
-<br>Configuration finale (le balayage varie d'une fois à l'autre en fonction de l'orientation de l'antenne), fichier <tt>dvb_channel.conf</tt> résultant:
+Configuration finale (le balayage varie d'une fois à l'autre en fonction de l'orientation de l'antenne), fichier <tt>dvb_channel.conf</tt> résultant:
 <pre>
 [CBFT-DT]
 	VCHANNEL = 2.1
@@ -494,13 +490,13 @@ Faire ensuite faire un logout/login de l'interface web sinon ca ne s'affiche pas
         DELIVERY_SYSTEM = ATSC
 </pre>
 
-= TVHeadend =
+# TVHeadend
 Une version plus récente que celle fournie par SynoCommunity pour installation manuelle se trouve ici:
 * https://github.com/th0ma7/synology/tree/master/packages
 Installer TVHeadend:
 <br>[[File:synology-PackageCenter-tvheadend.png|350px]]
 
-== Démarrage / Arrêt : Manuel ==
+## Démarrage / Arrêt : Manuel
 Via <tt>synoservice</tt>:'''
 <pre>$ sudo synoservice --restart pkgctl-tvheadend</pre>
 ou si erreur de réception de signal dû au périphérique de capture DVB:
@@ -513,8 +509,8 @@ $ sudo insmod /usr/local/lib/modules/$(uname -r)/em28xx-dvb.ko
 $ sudo synoservice --start pkgctl-tvheadend
 </pre>
 
-== Copies de Sauvegardes ==
-=== Sauvegarde : Manuelle ===
+## Copies de Sauvegardes
+### Sauvegarde : Manuelle
 Pour sauvegarder l'ensemble de la configuration ainsi que les scripts EPG:
 * Ajouter l'option <tt>--acls</tt> ou pas?  Théoriquement utilisé uniquement sur le répertoire des enregistrements?
 <pre>
@@ -532,7 +528,7 @@ $ sudo tar -jcvf - \
     > /volume1/backup/tvheadend/tvheadend-backup-`date +%Y%m%d-%H%M`.tar.bz2
 </pre>
 
-=== Sauvegarde : Automatique ===
+### Sauvegarde : Automatique
 Un script pour automatiser les copies de sauvegardes est disponible ici:
 * https://raw.githubusercontent.com/th0ma7/synology/master/TVH-backup.sh
 Il suffit de l'installer dans le répertoire <tt>/opt/bin</tt>:
@@ -549,7 +545,7 @@ Ensuite créer une tâche de sauvegarde automatique:
 &nbsp;[[File:synology-DSM-zap2xml-02.png|400px]]
 &nbsp;[[File:synology-DSM-zap2xml-03.png|400px]]
 
-=== Récupération ===
+### Récupération
 Arrêter <tt>tvheadend</tt>:
 <pre>
 $ sudo synoservice --stop pkgctl-tvheadend
@@ -563,7 +559,7 @@ $ sudo tar -jxvf /volume1/backup/tvheadend/tvheadend-backup-20190804-2149.tar.bz
 Télécharger la plus récente grille horaire:
 <pre>$ sudo su -s /bin/bash sc-tvheadend -c '~/bin/zap2xml.sh'</pre>
 
-== Configuration Wizard ==
+## Configuration Wizard
 <br>[[File:tvheadend-Welcome-01.png|400px]]
 
 <br>Créer les utilisateurs:
@@ -590,8 +586,8 @@ Les syntonisateurs "Câble" ne seront pas utilisés alors ils peuvent être lais
 
 <br>[[File:tvheadend-Welcome-07.png|400px]]
 
-== Configuration de base ==
-=== Mode Expert ===
+## Configuration de base
+### Mode Expert
 Aller dans la section <tt>Configuration</tt> -> <tt>General</tt> -> <tt>Base</tt>:
 <br>[[File:tvheadend-Configuration-General-Base-Menu.png]]
 
@@ -600,7 +596,7 @@ Monter le niveau d'interface par défaut a "<tt>Expert</tt>" rend disponible les
 * <tt>Channel / EPG</tt> -> <tt>EPG Grabber Modules</tt>
 [[File:tvheadend-Configuration-General-Base-Config.png]]
 
-== Caractères spéciaux ==
+## Caractères spéciaux
 Le fichier généré par <tt>tv_grab_file</tt> est au format UTF-8:
 <pre>
 $ file tv_grab_file.xmltv 
@@ -609,7 +605,7 @@ tv_grab_file.xmltv: XML 1.0 document, UTF-8 Unicode text
 Aller à Configuration -> DVB Inputs -> Networks afin d'éditer le réseau associé à nos poste et choisir l'encodage UTF-8.
 <br>[[File:DVBinput-Networks-ATSC-UTF8.png]]
 
-=== Icônes dans Kodi (Authentication Type) ===
+### Icônes dans Kodi (Authentication Type)
 Un problème découvert avec la version 4.3 concerne l'affichage des icônes dans le client Kodi.  Changer l'authentification à "Plain text & Digest" règle le tout.
 * https://tvheadend.org/issues/5370?next_issue_id=5369&prev_issue_id=5371
 Toujours dans la section <tt>Configuration</tt> -> <tt>General</tt> -> <tt>Base</tt>:
@@ -618,18 +614,18 @@ Toujours dans la section <tt>Configuration</tt> -> <tt>General</tt> -> <tt>Base<
 Changer l'authentification permise:
 <br>[[File:tvheadend-Configuration-General-Base-Config-AuthenticationType.png]]
 
-=== Hauppauge WinTV DualHD ===
+### Hauppauge WinTV DualHD
 Ce syntonisateur télé HD de Hauppauge peut être utilisé via des antennes terrestres (ATSC-T) ou par la câblodistribution (ATSC-C).  Puisque l'on utilise que l'antenne HD classique (ATSC-T) les syntonisateurs ATSC-C nous sont inutiles.
 <br>[[File:tvheadend-Configuration-Tuner.png]]
 
-==== Désactivation des syntonisateurs ATSC-C ====
+#### Désactivation des syntonisateurs ATSC-C
 Afin de réduire les ressources on peut alors les désactiver les syntonisateur ATSC-C en décochant "<tt>Enabled</tt>"
 <br>[[File:tvheadend-Configuration-Tuner-ATSC-C-Disable.png|400px]]
 
 <br>État final:
 <br>[[File:tvheadend-Configuration-Tuner-Final-Status.png|400px]]
 
-==== Configuration des syntonisateurs ATSC-T ====
+#### Configuration des syntonisateurs ATSC-T
 Après beaucoup de tests il s'avère que trois (4x) options doivent être activées afin d'être en mesure de:
 # voir Radio-Canada sans erreurs
 # obtenir la détection de la valeur de la puissance du signal
@@ -643,7 +639,7 @@ Voir commentaires #56:
 * https://discourse.osmc.tv/t/tvheadend-a-lot-of-continuity-errors/77815/61
 [[File:tvheadend-Tuner-Parameters.png|400px]]
 
-=== HDhomeRun ===
+### HDhomeRun
 Aucune configuration n'a été requise pour HDHomeRun CONNECT QUATRO et la détection du syntonisateur sur le réseau s'est faite sans intervention.  Le modèle exact utilisé est: HDHR5-4US 
 <br>[[File:tvheadend-tvadaptors-hdhomerun.png]]
 
@@ -653,7 +649,7 @@ Aucune configuration n'a été requise pour HDHomeRun CONNECT QUATRO et la déte
 Il y a une section pour entrer l'adresse de notre HDhomerun qu'il ne m'a pas été nécessaire de modifier:
 <br>[[File:tvheadend-config-general-hdhomerun.png]]
 
-=== Enregistrements ===
+### Enregistrements
 '''Note:''' Présume qu'un espace dédié à été préalablement mis en place à cet effet à une étape précédente.
 
 Via l'interface de configuration web accéder à la section "<tt>Digital Video Recorder Profiles</tt>":
@@ -688,7 +684,7 @@ Puis exécuter:
 * Skip commercials
 [[File:tvheadend-synology-reccordings-01.png]]
 
-==== Timeshift ====
+#### Timeshift
 <br>Avec tvheadend 4.3 Timeshift semble mieux fonctionner avec les paramètres suivants:
 * Répertoire <tt>/volume1/TV</tt>
 * Maximum RAM size (MB): 4000
@@ -702,7 +698,7 @@ Puis exécuter:
 * Filename character set: <tt>UTF-8</tt>
 [[File:TVheadend-DigitalVideoRecorderProfile-RecordingFileOptions.png|TVheadend-DigitalVideoRecorderProfile-RecordingFileOptions.png]]
 
-==== Fanart ====
+#### Fanart
 Activer le téléchargement d'informations détaillées provenant de themoviedb.org (tmdb).
 
 Se créer un compte à:
@@ -718,7 +714,7 @@ Dans les paramètres du compte créer une clé API pour développeur.
 
 Ajouter l'option "<tt>--tmdb-key 58fc10c0ac4ab187cd374b8055995c2d --tvdb-key 8US4QFN76CO7GN9E --tvdb-languages en,fr</tt>" puis enrgistrer les changements.
 
-== Balayage des canaux disponibles ==
+## Balayage des canaux disponibles
 En théorie le balayage a été effectué avec succès lors de la configuration initiale.  Cependant durant ou après l'alignement d'antennes il peut s'avérer requis d'effectuer de nouveau un balayage manuel de canaux maintenant détectés.
 ; ATSC-C: Télévision par Câble, non-requis, ne devrait pas apparaître si laissé "vide" lors de la configuration initiale
 ; ATSC-T: Télévision par antenne dite "Terrestre" (antenne HDTV classique)
@@ -744,21 +740,21 @@ Le principe est de sélectionner diverses configurations de balayage des ondes a
 <br>Le "mappage" des canaux disponibles prendra effet:
 <br>[[File:tvheadend-Status-ServiceMapper-MAPPING.png]]
 
-= Guide et icônes TV =
+# Guide télé et icônes
 
 Voir HOWTO complet à:
 * https://github.com/rocky4546/script.xmltv.tvheadend/wiki/Guide:-How-to-Setup-XMLTV-for-TVHeadEnd
 * https://tvheadend.org/boards/4/topics/10322
 
-== tvlistings.zap2it.com ==
+## tvlistings.zap2it.com
 Se créer un compte à:
 * https://tvlistings.zap2it.com/?aid=gapzap
 
 Se créer une liste de favoris correspondant à nos chaînes télé captées via notre antenne (ceci permet de réduire le téléchargement et réduit l'impact au site web):
 <br>[[File:tvlisting.zap2it-favoris.png|800px]]
 
-== zap2xml: Synology ==
-=== Installation des dépendances ===
+## zap2xml: Synology
+### Installation des dépendances
 Redémarrer <tt>tvheadend</tt>:
 <pre>
 $ sudo synoservice --start pkgctl-tvheadend
@@ -836,96 +832,10 @@ Créer une tâche quotidienne dans la DSM qui s'exécutera tout juste avant la t
 &nbsp;[[File:synology-DSM-zap2xml-02.png|400px]]
 &nbsp;[[File:synology-DSM-zap2xml-03.png|400px]]
 
-== zap2xml: Ubuntu ==
-Accéder au compte <tt>hts</tt>:
-<pre>
-$ sudo su - hts
-hts@th0ma7-TV:~$ id
-uid=111(hts) gid=117(hts) groups=117(hts)
-</pre>
-
-Télécharger le script perl <tt>zap2xml.pl</tt> et le déposer dans le compte <tt>hts</tt> à partir du site:
-* http://zap2xml.awardspace.info/
-<pre>$ curl -o zap2xml.pl http://phatic.ml/?h=18uj9yy</pre>
-
-En tant que <tt>root</tt> changer les permissions:
-<pre>
-root@th0ma7-TV:/home/hts# chown hts:video zap2xml.pl
-root@th0ma7-TV:/home/hts# chmod 755 zap2xml.pl
-</pre>
-
-Voici l'état du script:
-<pre>
-root@th0ma7-TV:/home/hts# file zap2xml.pl
-zap2xml.pl: Perl script text executable
-
-root@th0ma7-TV:/home/hts# ls -la zap2xml.pl
--rwxr-xr-x 1 hts video 50093 jan 13 09:40 zap2xml.pl
--rwxr-xr-x 1 hts video 49933 nov  5 20:05 zap2xml.pl
-
-root@th0ma7-TV:/home/hts# md5sum zap2xml.pl 
-a76bd308564be967bee4d34c25b07f75  zap2xml.pl
-fa95bdbc071adf786a1bca7ab97e3657  zap2xml.pl
-</pre>
-
-En tant qu'utilisateur <tt>hts</tt> créer le répertoire ~/.xmltv:
-<pre>
-$ mkdir --mode=0755 .xmltv
-$ chown hts:video .xmltv
-</pre>
-
-En tant qu'utilisateur <tt>hts</tt> faire un premier test manuel:
-<pre>$ sudo su - hts -c './zap2xml.pl -U -u th0ma7@gmail.com -p 9O08CwFAfgnUAu2O -d 7 -o ~/.xmltv/tv_grab_file.xmltv -l fr -I -i ~/.xmltv'</pre>
-
-<font color=red>DEBUG: </font> Je tente de trouver le problème avec le EPG dans kodi depuis la version 4.3 de tvheadend.  Peut-être qu'utiliser des options supplémentaires lors de la récupération à la source:
-* Ajout de -W pour obtenir plus de détails de la programmation
-* Ajout de -E "amp apos quot lt gt" afin d'encoder au standard XML ces exceptions
-Fait référence au BUG:
-* https://tvheadend.org/boards/5/topics/35265?r=35325
-* https://tvheadend.org/issues/5366
-* https://tvheadend.org/issues/5369
-<pre>$ sudo su - hts -c './zap2xml.pl -U -u th0ma7@gmail.com -p 9O08CwFAfgnUAu2O -d 7 -o ~/.xmltv/tv_grab_file.xmltv -l fr -E "amp apos quot lt gt" -I -W -i ~/.xmltv</pre>
-
-Créer un répertoire pour les journaux:
-<pre>
-$ mkdir log
-</pre>
-
-Créer une routine automatisée afin de télécharger les mises à jour du guide TV sur une base régulière:
-<pre>
-$ sudo -s
-# cat <<EOF > /etc/cron.d/zap2xml
-#
-# cron.d/zap2xml -- schedules periodic download of EPG for TVheadend
-#
-# By default, run every 6 hours
-0 */6 * * * hts [ -x /home/hts/zap2xml.pl ] && /home/hts/zap2xml.pl -U -u th0ma7@gmail.com -p 9O08CwFAfgnUAu2O -d 14 -o ~/.xmltv/tv_grab_file.xmltv -l fr -I -i ~/.xmltv >> /home/hts/log/zap2xml.log 2>&1
-0 */6 * * * hts [ -x /home/hts/zap2xml.pl ] && /home/hts/zap2xml.pl -U -u th0ma7@gmail.com -p 9O08CwFAfgnUAu2O -d 14 -o ~/.xmltv/tv_grab_file.xmltv -l fr -E "amp apos quot lt gt" -I -W -i ~/.xmltv >> /home/hts/log/zap2xml.log 2>&1
-EOF
-</pre>
-
-Préparer le nettoyage automatique des journaux:
-<pre>
-$ sudo -s
-# cat <<EOF > /etc/logrotate.d/zap2xml
-/home/hts/log/zap2xml.log {
-       daily
-       rotate 7
-       copytruncate
-       delaycompress
-       compress
-       notifempty
-       missingok
-}
-EOF
-</pre>
-
-== <tt>TVHeadend</tt> - EPG Grabber ==
+## TVHeadend</tt> - EPG Grabber
 
 Documentation générale:
 * https://docs.tvheadend.org/webui/config_epggrab/
-
-'''Synology:'''
 <br>Dans la section <tt>Configuration</tt> -> <tt>General</tt> -> <tt>Base</tt>:
 <br>[[File:tvheadend-Configuration-General-Base-Menu.png]]
 
@@ -941,16 +851,6 @@ $ sudo ln -s /var/packages/tvheadend/target/bin/tv_grab_file /usr/local/bin/tv_g
 $ sudo synoservice --restart pkgctl-tvheadend
 </pre>
 
-'''Ubuntu:'''
-<br>Ajouter un nouveau "<tt>EPG Grabber Module</tt>" en téléchargeant <tt>tv-grab-file</tt> et le rendre exécutable puis recharger TVHeadend:
-<pre>
-$ sudo wget https://raw.githubusercontent.com/Rigolo/tv-grab-file/master/tv_grab_file -P /usr/local/bin
-$ sudo chmod 755 /usr/local/bin/tv_grab_file
-$ sudo su - hts -c '/usr/bin/tv_find_grabbers'
-$ sudo systemctl restart tvheadend
-</pre>
-
-'''Commun:'''
 <br>Aller dans l'interface de configuration de <tt>TVheadend</tt> dans la section "<tt>Collecteur d'EPG</tt>":
 [[File:tvheadend-CollecteurEPG-Menu.png]]
 
@@ -981,7 +881,7 @@ Accéder à la section <tt>Chaines</tt> et configurer chaque poste afin d'associ
 <pre>$ sudo systemctl restart tvheadend</pre>
 [[File:TVheadend-Channels-Setup.png|TVheadend-Channels-Setup.png]]
 
-= Kodi =
+# Kodi
 * http://kodi.wiki/view/Tvheadend
 
 Installer KODI:
@@ -993,19 +893,18 @@ $ sudo apt-get install kodi
 Installer le plugins PVR TVheadend (Ubuntu):
 <pre>$ sudo apt-get install kodi-pvr-hts</pre>
 
-== Guide: long délai à obtenir ==
+## Guide: long délai à obtenir
 Redémarrer <tt>tvheadend</tt>:
 <pre>$ sudo systemctl restart tvheadend</pre>
 
-
-== Icônes ==
+## Icônes
 Pour effacer les icônes (force un re-téléchargement au démarrage subséquent):
 <pre>$ rm $HOME/.kodi/userdata/Thumbnails/*/*.png</pre>
 
 Effacer le guide?!? (à confirmer)
 <pre>$ rm $HOME/.kodi/userdata/Database/Textures13.db</pre>
 
-== Erreur ==
+## Erreur
 <pre>
 11:47:50.981 T:140497557378816   ERROR: AddOnLog: Tvheadend HTSP Client: pvr.hts - Command addDvrEntry failed: User does not have access
 11:47:50.981 T:140497557378816   ERROR: PVR - AddTimer - addon 'Tvheadend:192.168.80.11:9982' returned an error: server error
