@@ -127,54 +127,31 @@ status SCVYL | signal  82% | snr   0% | ber -1 | unc 0 | FE_HAS_LOCK
 ### Postes Détectés
 Liste des canaux:
 * https://www.illicotech.com/NumOTA.html
-{| class="wikitable sortable"
-|-
-! # !! ID<br>(<tt>dvbv5-scan</tt>) !! ID<br>(<tt>tvheadend</tt>) !! Nom !! Fréquence<br>(<tt>dvbv5-scan</tt>) !! Omni<br>(hauppauge)!! Omni<br>(hdhomerun) !! Uni<br>(hauppauge) !! Uni<br>(hdhomerun)
-|-
-| 2.1 || CBFT-DT || MONTREAL CBFT-DT || ICI Radio-Canada || 503000000 || <font color=green>100%</font> || Strength: <font color=darkgreen>87-89%</font><br>Quality (SNR): <font color=darkgreen>100%</font> || <font color=green>100%</font> || Strength: <font color=darkgreen>90-91%</font><br>Quality (SNR): <font color=darkgreen>100%</font>
-|-
-| 3.1 || WCAX-HD || WCAX || CBS || 521000000 || <font color=green>91-92%</font> || Strength: <font color=darkorange>62-63%</font><br>Quality (SNR): <font color=green>74-86%</font> || <font color=green>82-83%</font> || Strength: <font color=red>46-47%</font><br>Quality (SNR): <font color=darkorange>60-64%</font>
-|-
-| 3.2 || Movies || Movies || Movies || 521000000 || <font color=green>91-94%</font> || Strength: <font color=darkorange>64-69%</font><br>Quality (SNR): <font color=green>77-79%</font> || <font color=green>82-83%</font> || Strength: <font color=red>45-46%</font><br>Quality (SNR): <font color=darkorange>56-58%</font>
-|-
-| 3.3 || Ion || Ion || Ion || 521000000 || <font color=green>90-94%</font> || Strength: <font color=darkorange>66-69%</font><br>Quality (SNR): <font color=green>74-83%</font> || <font color=green>82-83%</font> || Strength: <font color=red>47-49%</font><br>Quality (SNR): <font color=darkorange>61-65%</font>
-|-
-| 3.4 || StartTV || StartTV || StartTV || 521000000 || <font color=green>89-93%</font> || Strength: <font color=darkorange>64-66%</font><br>Quality (SNR): <font color=green>78-84%</font> || <font color=green>83-84%</font> || Strength: <font color=red>47-49%</font><br>Quality (SNR): <font color=darkorange>58-67%</font>
-|-
-| 5.1 || WPTZ-HD || WPTZ || NBC || 473000000 || <font color=green>91-92%</font> || Strength: <font color=darkorange>61-62%</font><br>Quality (SNR): <font color=green>78-82%</font> || <font color=red>FAIL</font> || <font color=red>FAIL</font>
-|-
-| 5.3 || Me TV || Me TV || Me TV || 473000000 || <font color=green>92-93%</font> || Strength: <font color=darkorange>61-62%</font><br>Quality (SNR): <font color=green>78-82%</font> || <font color=red>FAIL</font> || <font color=red>FAIL</font>
-|-
-| 6.1 || CBMT-DT || MONTREAL CBMT-DT || CBC || 515000000 || <font color=green>100%</font> || Strength: <font color=darkgreen>87-88%</font><br>Quality (SNR): <font color=darkgreen>100%</font> || <font color=green>100%</font> || Strength: <font color=darkgreen>89%</font><br>Quality (SNR): <font color=darkgreen>100%</font>
-|-
-| 10.1 || CFTM-HD || CFTM || TVA || 195000000 || <font color=green>86%</font> || Strength: <font color=darkorange>69%</font><br>Quality (SNR): <font color=darkorange>66-68%</font> || <font color=green>100%</font> || Strength: <font color=green>77%</font><br>Quality (SNR): <font color=darkgreen>100%</font>
-|-
-| 12.1 || CFCF || CFCF || --- || --- || --- || --- || --- || ---
-|-
-| 15.1 || CKMI || CKMI || Global || 479000000 || <font color=red>FAIL</font> || Strength: <font color=darkorange>63%</font><br>Quality (SNR): <font color=green>81%</font> || <font color=green>-</font> || Strength: <font color=red>48-49%</font><br>Quality (SNR): <font color=green>77%</font>
-|-
-| 17.1 || CIVM-HD || CIVM || Télé-Québec || 545000000 || <font color=green>95-96%</font> || Strength: <font color=darkorange>67%</font><br>Quality (SNR): <font color=green>85%</font> || <font color=green>94-95%</font> || Strength: <font color=darkorange>56-57%</font><br>Quality (SNR): <font color=darkgreen>93-94%</font>
-|-
-| 31.1 || WNNE-HD || WNNE-HD || CW || 473000000 || <font color=green>91-92%</font> || Strength: <font color=darkorange>69%</font><br>Quality (SNR): <font color=green>79%</font> || <font color=red>FAIL</font> || <font color=red>FAIL</font>
-|-
-| 33.1 || VPBS || VPBS-1 || PBS || 581000000 || <font color=green>94-95%</font> || Strength: <font color=darkorange>61-62%</font><br>Quality (SNR): <font color=green>85-86%</font> || <font color=red>FAIL</font> || <font color=red>FAIL</font>
-|-
-| 33.2 || VPBS+ || VPBS-2 || PBS+ || 581000000 || <font color=green>93-94%</font> || Strength: <font color=darkorange>62-63%</font><br>Quality (SNR): <font color=green>83-92%</font> || <font color=red>FAIL</font> || <font color=red>FAIL</font>
-|-
-| 33.3 || CREATE || VPBS-3 || Create || 581000000 || <font color=green>92-93%</font> || Strength: <font color=darkorange>62-63%</font><br>Quality (SNR): <font color=green>82-86%</font> || <font color=red>FAIL</font> || <font color=red>FAIL</font>
-|-
-| 33.4 || VTKIDS || VPBS-4 || PBS Kids || 581000000 || <font color=green>94%</font> || Strength: <font color=darkorange>64-65%</font><br>Quality (SNR): <font color=green>84-86%</font> || <font color=red>FAIL</font> || <font color=red>FAIL</font>
-|-
-| 35.1 || CFJP-DT || V-Télé || V-Télé || 599000000 || <font color=green>96-97%</font> || Strength: <font color=green>70-71%</font><br>Quality (SNR): <font color=green>84-85%</font> || <font color=green>89-90%</font> || Strength: <font color=darkorange>51-52%</font><br>Quality (SNR): <font color=green>79-84%</font>
-|-
-| 44.1 || WFFF-DT || WFFF-DT || Fox || 647000000 || <font color=red>FAIL</font> || <font color=red>FAIL</font> || <font color=red>FAIL</font> || <font color=red>FAIL</font>
-|-
-| 44.2 || Escape || Escape || Escape || 647000000 || <font color=red>FAIL</font> || <font color=red>FAIL</font> || <font color=red>FAIL</font> || <font color=red>FAIL</font>
-|-
-| 44.3 || Bounce || Bounce || Bounce || 647000000 || <font color=red>FAIL</font> || <font color=red>FAIL</font> || <font color=red>FAIL</font> || <font color=red>FAIL</font>
-|-
-| 62.1 || CJNTDT || CJNT || CityTV || 683000000 || <font color=green>91-92%</font> || Strength: <font color=darkorange>57-58%</font><br>Quality (SNR): <font color=green>79-80%</font> || <font color=green>87%</font> || <font color=red>FAIL</font>
-|}
+
+| no | ID<br>(<tt>dvbv5-scan</tt>) | ID<br>(<tt>tvheadend</tt>) | Nom | Fréquence<br>(<tt>dvbv5-scan</tt>) | Omni<br>(hauppauge) | Omni<br>(hdhomerun) | Uni<br>(hauppauge) | Uni<br>(hdhomerun)|
+|---|---|---|---|---|---|---|---|---|
+| 2.1 | CBFT-DT | MONTREAL CBFT-DT | ICI Radio-Canada | 503000000 | <font color=green>100%</font> | Strength: <font color=darkgreen>87-89%</font><br>Quality (SNR): <font color=darkgreen>100%</font> | <font color=green>100%</font> | Strength: <font color=darkgreen>90-91%</font><br>Quality (SNR): <font color=darkgreen>100%</font>
+| 3.1 | WCAX-HD | WCAX | CBS | 521000000 | <font color=green>91-92%</font> | Strength: <font color=darkorange>62-63%</font><br>Quality (SNR): <font color=green>74-86%</font> | <font color=green>82-83%</font> | Strength: <font color=red>46-47%</font><br>Quality (SNR): <font color=darkorange>60-64%</font>
+| 3.2 | Movies | Movies | Movies | 521000000 | <font color=green>91-94%</font> | Strength: <font color=darkorange>64-69%</font><br>Quality (SNR): <font color=green>77-79%</font> | <font color=green>82-83%</font> | Strength: <font color=red>45-46%</font><br>Quality (SNR): <font color=darkorange>56-58%</font>
+| 3.3 | Ion | Ion | Ion | 521000000 | <font color=green>90-94%</font> | Strength: <font color=darkorange>66-69%</font><br>Quality (SNR): <font color=green>74-83%</font> | <font color=green>82-83%</font> | Strength: <font color=red>47-49%</font><br>Quality (SNR): <font color=darkorange>61-65%</font>
+| 3.4 | StartTV | StartTV | StartTV | 521000000 | <font color=green>89-93%</font> | Strength: <font color=darkorange>64-66%</font><br>Quality (SNR): <font color=green>78-84%</font> | <font color=green>83-84%</font> | Strength: <font color=red>47-49%</font><br>Quality (SNR): <font color=darkorange>58-67%</font>
+| 5.1 | WPTZ-HD | WPTZ | NBC | 473000000 | <font color=green>91-92%</font> | Strength: <font color=darkorange>61-62%</font><br>Quality (SNR): <font color=green>78-82%</font> | <font color=red>FAIL</font> | <font color=red>FAIL</font>
+| 5.3 | Me TV | Me TV | Me TV | 473000000 | <font color=green>92-93%</font> | Strength: <font color=darkorange>61-62%</font><br>Quality (SNR): <font color=green>78-82%</font> | <font color=red>FAIL</font> | <font color=red>FAIL</font>
+| 6.1 | CBMT-DT | MONTREAL CBMT-DT | CBC | 515000000 | <font color=green>100%</font> | Strength: <font color=darkgreen>87-88%</font><br>Quality (SNR): <font color=darkgreen>100%</font> | <font color=green>100%</font> | Strength: <font color=darkgreen>89%</font><br>Quality (SNR): <font color=darkgreen>100%</font>
+| 10.1 | CFTM-HD | CFTM | TVA | 195000000 | <font color=green>86%</font> | Strength: <font color=darkorange>69%</font><br>Quality (SNR): <font color=darkorange>66-68%</font> | <font color=green>100%</font> | Strength: <font color=green>77%</font><br>Quality (SNR): <font color=darkgreen>100%</font>
+| 12.1 | CFCF | CFCF | --- | --- | --- | --- | --- | ---
+| 15.1 | CKMI | CKMI | Global | 479000000 | <font color=red>FAIL</font> | Strength: <font color=darkorange>63%</font><br>Quality (SNR): <font color=green>81%</font> | <font color=green>-</font> | Strength: <font color=red>48-49%</font><br>Quality (SNR): <font color=green>77%</font>
+| 17.1 | CIVM-HD | CIVM | Télé-Québec | 545000000 | <font color=green>95-96%</font> | Strength: <font color=darkorange>67%</font><br>Quality (SNR): <font color=green>85%</font> | <font color=green>94-95%</font> | Strength: <font color=darkorange>56-57%</font><br>Quality (SNR): <font color=darkgreen>93-94%</font>
+| 31.1 | WNNE-HD | WNNE-HD | CW | 473000000 | <font color=green>91-92%</font> | Strength: <font color=darkorange>69%</font><br>Quality (SNR): <font color=green>79%</font> | <font color=red>FAIL</font> | <font color=red>FAIL</font>
+| 33.1 | VPBS | VPBS-1 | PBS | 581000000 | <font color=green>94-95%</font> | Strength: <font color=darkorange>61-62%</font><br>Quality (SNR): <font color=green>85-86%</font> | <font color=red>FAIL</font> | <font color=red>FAIL</font>
+| 33.2 | VPBS+ | VPBS-2 | PBS+ | 581000000 | <font color=green>93-94%</font> | Strength: <font color=darkorange>62-63%</font><br>Quality (SNR): <font color=green>83-92%</font> | <font color=red>FAIL</font> | <font color=red>FAIL</font>
+| 33.3 | CREATE | VPBS-3 | Create | 581000000 | <font color=green>92-93%</font> | Strength: <font color=darkorange>62-63%</font><br>Quality (SNR): <font color=green>82-86%</font> | <font color=red>FAIL</font> | <font color=red>FAIL</font>
+| 33.4 | VTKIDS | VPBS-4 | PBS Kids | 581000000 | <font color=green>94%</font> | Strength: <font color=darkorange>64-65%</font><br>Quality (SNR): <font color=green>84-86%</font> | <font color=red>FAIL</font> | <font color=red>FAIL</font>
+| 35.1 | CFJP-DT | V-Télé | V-Télé | 599000000 | <font color=green>96-97%</font> | Strength: <font color=green>70-71%</font><br>Quality (SNR): <font color=green>84-85%</font> | <font color=green>89-90%</font> | Strength: <font color=darkorange>51-52%</font><br>Quality (SNR): <font color=green>79-84%</font>
+| 44.1 | WFFF-DT | WFFF-DT | Fox | 647000000 | <font color=red>FAIL</font> | <font color=red>FAIL</font> | <font color=red>FAIL</font> | <font color=red>FAIL</font>
+| 44.2 | Escape | Escape | Escape | 647000000 | <font color=red>FAIL</font> | <font color=red>FAIL</font> | <font color=red>FAIL</font> | <font color=red>FAIL</font>
+| 44.3 | Bounce | Bounce | Bounce | 647000000 | <font color=red>FAIL</font> | <font color=red>FAIL</font> | <font color=red>FAIL</font> | <font color=red>FAIL</font>
+| 62.1 | CJNTDT | CJNT | CityTV | 683000000 | <font color=green>91-92%</font> | Strength: <font color=darkorange>57-58%</font><br>Quality (SNR): <font color=green>79-80%</font> | <font color=green>87%</font> | <font color=red>FAIL</font>
 
 ### Configuration
 La configuration qui suit peut être copiée pour utilisation de balayage par TVheadend.  Le nom du fichier destination (`$DEST`) peut être ajusté en fonction de votre localisation.  À noter qu'il est essentiel d'effectuer un déconnexion/reconnexion de l'interface d'administration afin que les modifications prennent effet!
