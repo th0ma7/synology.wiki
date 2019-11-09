@@ -1,31 +1,36 @@
 # Kodi
 * http://kodi.wiki/view/Tvheadend
 
+## Amazon FireTV 4K
+Via le client "Downloader" accéder à l'URL de kodi:
+* https://kodi.tv/download
+
+Télécharger la version "ARMv7a-32bit" du client Android.
+
+## Ubuntu
 Installer KODI:
 <pre>
-$ sudo apt-get update
-$ sudo apt-get install kodi
+$ sudo apt update
+$ sudo apt install kodi
 </pre>
 
 Installer le plugins PVR TVheadend (Ubuntu):
-<pre>$ sudo apt-get install kodi-pvr-hts</pre>
+<pre>$ sudo apt install kodi-pvr-hts</pre>
 
-## Guide: long délai à obtenir
-Redémarrer <tt>tvheadend</tt>:
-<pre>$ sudo systemctl restart tvheadend</pre>
-
-## Icônes
+## Dépannage
+### Icônes
 Pour effacer les icônes (force un re-téléchargement au démarrage subséquent):
 <pre>$ rm $HOME/.kodi/userdata/Thumbnails/*/*.png</pre>
 
 Effacer le guide?!? (à confirmer)
 <pre>$ rm $HOME/.kodi/userdata/Database/Textures13.db</pre>
 
-## Erreur
+### Erreur ÉPG
+Dans certains cas on obtient une erreur de téléchargement du guide (ÉPG).  L'activation de l'option de "<tt>Transfert asynchrone de l'ÉGP</tt>" dans les paramètres avancés du client TVheadend HTSP de Kodi règle le problème.
+
+Fichier jouraux du client Kodi lorsque le problème survient:
 <pre>
 11:47:50.981 T:140497557378816   ERROR: AddOnLog: Tvheadend HTSP Client: pvr.hts - Command addDvrEntry failed: User does not have access
 11:47:50.981 T:140497557378816   ERROR: PVR - AddTimer - addon 'Tvheadend:192.168.80.11:9982' returned an error: server error
 11:47:50.981 T:140497557378816   ERROR: PVR - AddTimer - cannot add timer to client '2025648334': server error
 </pre>
-
-Pour corriger activer l'option de "<tt>Transfert asynchrone de l'ÉGP</tt>" dans les paramètres avancés du client TVheadend HTSP de Kodi.
