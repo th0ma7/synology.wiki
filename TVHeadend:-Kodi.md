@@ -11,7 +11,7 @@ Dans la section "Web Interface Setting"
 Activer l'option "Kodi label formatting support"
 <br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-kodi_label_formatting_support.png)
 
-# Clients Amazon FireTV 4K
+# Client: Amazon FireTV 4K
 Via le client "Downloader" accéder à l'URL de kodi:
 * https://kodi.tv/download
 
