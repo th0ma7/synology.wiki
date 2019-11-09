@@ -8,14 +8,30 @@ Via le client "Downloader" accéder à l'URL de kodi:
 Télécharger la version "ARMv7a-32bit" du client Android.
 
 ## Ubuntu
-Installer KODI:
+
+### Installation standard
+Installer KODI via les canaux standards, incluant l'addiciel numériscope TVheadend:
 <pre>
 $ sudo apt update
-$ sudo apt install kodi
+$ sudo apt install kodi kodi-pvr-hts
 </pre>
 
-Installer le plugins PVR TVheadend (Ubuntu):
-<pre>$ sudo apt install kodi-pvr-hts</pre>
+### Installation avancée
+Installer le canal PPA:
+* https://www.ubuntuupdates.org/ppa/xbmc
+<pre>sudo add-apt-repository ppa:team-xbmc/ppa</pre>
+
+Mettre à jour la BD les canaux APT et effacer les versions précédentes:
+<pre>
+$ sudo apt update
+$ sudo apt remove --purge kodi
+$ sudo apt autoremove --purge
+</pre>
+
+Installer Kodi (installera automatiquement kodi-inputstream-adaptive):
+<pre>
+$ sudo apt install kodi kodi-pvr-hts
+</pre>
 
 ## Dépannage
 ### Icônes
