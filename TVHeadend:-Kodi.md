@@ -1,22 +1,31 @@
 # Kodi
 * http://kodi.wiki/view/Tvheadend
 
-## Amazon FireTV 4K
+# Serveur: TVHeadend
+Accéder aux configurations de base:
+<br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-menu-configuration-general-base.png)
+
+Dans la section "Web Interface Setting"
+<br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-menu-configuration-general-base-Web_Interface_Settings.png)
+
+Activer l'option "Kodi label formatting support"
+<br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-kodi_label_formatting_support.png)
+
+# Clients Amazon FireTV 4K
 Via le client "Downloader" accéder à l'URL de kodi:
 * https://kodi.tv/download
 
 Télécharger la version "ARMv7a-32bit" du client Android.
 
-## Ubuntu
-
-### Installation standard
+# Client: Ubuntu
+## Installation standard
 Installer KODI via les canaux standards, incluant l'addiciel numériscope TVheadend:
 <pre>
 $ sudo apt update
 $ sudo apt install kodi kodi-pvr-hts
 </pre>
 
-### Installation avancée
+## Installation avancée
 Installer le canal PPA:
 * https://www.ubuntuupdates.org/ppa/xbmc
 <pre>$ sudo add-apt-repository ppa:team-xbmc/ppa</pre>
