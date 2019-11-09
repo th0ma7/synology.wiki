@@ -19,7 +19,7 @@ $ sudo apt install kodi kodi-pvr-hts
 ### Installation avancée
 Installer le canal PPA:
 * https://www.ubuntuupdates.org/ppa/xbmc
-<pre>sudo add-apt-repository ppa:team-xbmc/ppa</pre>
+<pre>$ sudo add-apt-repository ppa:team-xbmc/ppa</pre>
 
 Mettre à jour la BD les canaux APT et effacer les versions précédentes:
 <pre>
