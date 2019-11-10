@@ -200,31 +200,42 @@ Via le panneau de configuration -> Planificateur de tâches, créer une tâche q
 Documentation générale:
 * https://docs.tvheadend.org/webui/config_epggrab/
 
-<br>Dans la section <tt>Configuration</tt> -> <tt>General</tt> -> <tt>Base</tt>:
-<br>[[File:tvheadend-Configuration-General-Base-Menu.png]]
-
-Ajuster le chemin vers les icônes pour <tt>file://usr/local/tvheadend/.xmltv/</tt>:
-<br>[[File:tvheadend-synology-icones-config-general.png]]
-
-Ajouter un nouveau "<tt>EPG Grabber Module</tt>" en téléchargeant <tt>tv-grab-file</tt> et le rendre exécutable puis recharger TVHeadend:
+Ajouter un nouveau collecteur d'ÉPG en téléchargeant le script `tv_grab_file` puis ajuster ses permissions:
 ```
 $ sudo wget https://raw.githubusercontent.com/Rigolo/tv-grab-file/master/tv_grab_file -P /var/packages/tvheadend/target/bin
 $ sudo chown sc-tvheadend:tvheadend /var/packages/tvheadend/target/bin/tv_grab_file
 $ sudo chmod 755 /var/packages/tvheadend/target/bin/tv_grab_file
 $ sudo ln -s /var/packages/tvheadend/target/bin/tv_grab_file /usr/local/bin/tv_grab_file
+```
+Redémarrer `tvheadend` afin de détecter le présence du nouveau collecteur d'ÉPG:
+```
 $ sudo synoservice --restart pkgctl-tvheadend
 ```
 
-<br>Aller dans l'interface de configuration de <tt>TVheadend</tt> dans la section "<tt>Collecteur d'EPG</tt>":
-[[File:tvheadend-CollecteurEPG-Menu.png]]
+Aller dans l'interface de configuration de <tt>TVHeadend</tt> et accéder aux configurations de base:
+<br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-menu-configuration-general-base.png)
 
-Cocher les options suivantes:
-* Update channel icon (Mise à jour de l'icônes des chaines)
+Ajuster le chemin vers les icônes pour <tt>file://usr/local/tvheadend/.xmltv/</tt>:
+<img src="https://github.com/th0ma7/synology/blob/master/images/tvheadend-configuration-general-base-icons.png" width="600">
+
+Accéder à la section "<tt>Collecteur d'EPG</tt>":
+<br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-menu-configuration-epg-collecteur_epg.png)
+
+Dans la section général cocher les options suivantes:
+* Mise à jour de l'icônes des chaines
 * Save EPG to disk after xmltv import
-[[File:tvheadend-CollecteurEPG-Config.png]]
+<img src="https://github.com/th0ma7/synology/blob/master/images/tvheadend-configuration-epg-modules_epg-general.png">
+
+Dans la section "Internal Grabber Settings" ajuster la tâche quotidienne à une heure de votre choix, 10 minutes suivant la capture d'ÉPG provenant de la tâche planifiée `zap2xml`.  Je tente d'ajuster les heures en fonction de moments où le système est le moins utilisé (attention, ici en heure UTC):
+```
+# Default config (08:10 and 18:10 UTC everyday)
+10 8 * * *
+10 18 * * *
+```
+<img src="https://github.com/th0ma7/synology/blob/master/images/tvheadend-configuration-epg-modules_epg-internal_grabber.png">
 
 Aller dans l'interface de configuration de <tt>TVheadend</tt> dans la section "<tt>EPG Grabber Module</tt>":
-<br>[[File:TVheadend-EPGgrabberModule.png|TVheadend-EPGgrabberModule.png]]
+<br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-menu-configuration-epg-modules_epg.png)
 
 Trouver le module nommé "<tt>tv_grab_file is a simple grabber that just read the ~/.xmltv/tv_grab_file.xmltv file</tt>":
 <br>[[File:tv_grab_file-module.png|tv_grab_file-module.png]]
