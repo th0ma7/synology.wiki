@@ -244,7 +244,7 @@ Cocher/activer les options suivantes:
 * Activé: coché
 * Priorité: 1
 * Numéro de la chaîne (heuristique): Only digits
-<br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-configuration-epg-modules_epg-tv_grab_file-settings.png)
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/tvheadend-configuration-epg-modules_epg-tv_grab_file-settings.png" width="400">
 
 Ensuite forcer une première exécution des collecteurs d'ÉPG via le bouton "`Relancer l'acquisition EPG interne`":
 <br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-configuration-epg-modules_epg-run_internal_grabbers.png)
@@ -252,5 +252,7 @@ Ensuite forcer une première exécution des collecteurs d'ÉPG via le bouton "`R
 Accéder à la section "<tt>Chaînes</tt>":
 <br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-menu-configuration-epg-chaines.png)
 
-Configurer chaque poste afin d'associer une "Source de l'EPG" correspondante.  Associer manuellement les chaînes en complétant le chemin avec le nom de l'icône correspondant au numéro de chaine <tt>.png</tt>
-[[File:tvheadend-synology-chaines-icones.png]]
+Configurer chaque poste afin d'associer une "Source de l'EPG" correspondante:
+<img src="https://github.com/th0ma7/synology/blob/master/images/tvheadend-configuration-epg-chaines-liste-chaine_epg.png" width="900">
+
+Lors des mises à jour d'ÉPG subséquentes les icônes se mettront à jour automatiquement avec référence au site web source de zap2it tel que `https://zap2it.tmsimg.com/h3/NowShowing/45867/s16371_h3_aa.png`.  Entre-temps il est possible d'associer manuellement chaque chaîne en complétant le chemin avec le nom de l'icône correspondant au numéro de chaine <tt>.png</tt> tel que `file://usr/local/tvheadend/.xmltv/2.1.png`
