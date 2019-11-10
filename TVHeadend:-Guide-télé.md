@@ -19,24 +19,24 @@ Installer le paquet Entware:
 
 ## Make
 Mettre à jour la liste des paquets:
-<pre>
+```
 $ sudo -i
 # /opt/bin/opkg update
 Downloading http://bin.entware.net/x64-k3.2/Packages.gz
 Updated list of available packages in /opt/var/opkg-lists/entware
-</pre>
+```
 
 Installer <tt>make</tt>:
-<pre>
+```
 # /opt/bin/opkg install make
 Installing make (4.2.1-2) to root...
 Downloading http://bin.entware.net/x64-k3.2/make_4.2.1-2_x64-3.2.ipk
 Configuring make.
 # logout
-</pre>
+```
 
 Valider l'état:
-<pre>
+```
 $ export PATH=$PATH:/opt/bin
 $ make --version
 GNU Make 4.2.1
@@ -45,14 +45,14 @@ Copyright (C) 1988-2016 Free Software Foundation, Inc.
 License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 This is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
-</pre>
+```
 
 ## Perl
 Installer le paquet Perl:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-perl-01.png" width="400">
 
 **OPTIONNEL:** Effectuer la configuration de base des modules CPAN essentiels
-<pre>
+```
 $ export PATH=$PATH:/opt/bin
 $ cpan
 Would you like to configure as much as possible automatically? [yes]
@@ -76,29 +76,29 @@ PERL_MM_OPT="INSTALL_BASE=/var/services/homes/admin/perl5"; export PERL_MM_OPT;
 commit: wrote '/var/services/homes/admin/.cpan/CPAN/MyConfig.pm'
 
 You can re-run configuration any time with 'o conf init' in the CPAN shell
-</pre>
+```
 
 Installer le module <tt>install Test::Pod</tt>:
-<pre>
+```
 cpan[*]> install Test::Pod
   ETHER/Test-Pod-1.52.tar.gz
   /opt/bin/make install  -- OK
-</pre>
+```
 
 Installer le module <tt>JSOM</tt>:
-<pre>
+```
 cpan[*]> install JSON
   ISHIGAKI/JSON-4.02.tar.gz
   /opt/bin/make install  -- OK
-</pre>
+```
 
 Installer le module <tt>LWP::Protocol::https</tt>:
-<pre>
+```
 cpan[*]> install LWP::Protocol::https
   OALDERS/LWP-Protocol-https-6.07.tar.gz
   /opt/bin/make install  -- OK
 cpan[*]> quit
-</pre>
+```
 
 # Guide télé et icônes
 
@@ -116,7 +116,7 @@ Se créer une liste de favoris correspondant à nos chaînes télé captées via
 ## zap2xml
 ### Installation des dépendances
 Réexécuter la configuration CPAN pour l'utilisateur <tt>sc-tvheadend</tt>:
-<pre>
+```
 $ sudo su -s /bin/bash sc-tvheadend -c 'PATH=$PATH:/opt/bin cpan'
 
 Would you like to configure as much as possible automatically? [yes]
@@ -138,28 +138,28 @@ cpan[1]> install Test::Pod
 cpan[2]> install JSON
 cpan[3]> install LWP::Protocol::https
 cpan[4]> quit
-</pre>
+```
 
 ### <tt>zap2xml.pl</tt>
 Télécharger le script perl <tt>zap2xml.pl</tt> et le déposer dans le compte <tt>sc-tvheadend</tt> à partir du site:
 * http://zap2xml.awardspace.info/
 
 '''NOTE:''' L'adresse exacte de téléchargement varie en fonction des révisions
-<pre>
+```
 $ sudo curl -o ~sc-tvheadend/bin/zap2xml.pl http://phatic.ml/?h=114b1dm
 $ sudo chmod 0755 ~sc-tvheadend/bin/zap2xml.pl
 $ sudo chown sc-tvheadend:tvheadend ~sc-tvheadend/bin/zap2xml.pl
-</pre>
+```
 
 Créer le répertoire <tt>~sc-tvheadend/.xmltv</tt> et <tt>~sc-tvheadend/cache</tt>:
-<pre>
+```
 $ sudo mkdir --mode=0755 ~sc-tvheadend/.xmltv ~sc-tvheadend/cache
 $ sudo chown sc-tvheadend:tvheadend ~sc-tvheadend/.xmltv ~sc-tvheadend/cache
-</pre>
+```
 
 Créer un script d'exécution <tt>~sc-tvheadend/bin/zap2xml.sh</tt> afin d'acquérir l'environnement Perl et de télécharger 15 jours de guide télé.  Utiliser votre nom d'utilisateur (<tt>user</tt>) et mot de passe (<tt>passwd</tt>) de votre compte tvlistings.zap2it.com:
 * On télécharge 15 jours dans le but que Kodi soit toujours en mesure d'avoir accès à un minimum de 14 jours dans le guide horaire
-<pre>
+```
 #!/bin/sh
 
 PATH="/var/packages/tvheadend/target/perl5/bin${PATH:+:${PATH}}"; export PATH;
@@ -168,17 +168,19 @@ PERL_LOCAL_LIB_ROOT="/var/packages/tvheadend/target/perl5${PERL_LOCAL_LIB_ROOT:+
 PERL_MB_OPT="--install_base \"/var/packages/tvheadend/target/perl5\""; export PERL_MB_OPT;
 PERL_MM_OPT="INSTALL_BASE=/var/packages/tvheadend/target/perl5"; export PERL_MM_OPT;
 
-~/bin/zap2xml.pl -U -u <user> -p <passwd> -d 15 -c ~/cache -o ~/.xmltv/tv_grab_file.xmltv -l fr -I -i ~/.xmltv 
-</pre>
+~/bin/zap2xml.pl -U -u <user> -p <passwd> -d 15 -c ~/cache -o ~/.xmltv/tv_grab_file.xmltv -l fr -I -i ~/.xmltv
+```
 
 Ajuster les permissions du script d'exécution:
-<pre>
+```
 $ sudo chown sc-tvheadend:tvheadend ~sc-tvheadend/bin/zap2xml.sh
 $ sudo chmod 0755 ~sc-tvheadend/bin/zap2xml.sh
-</pre>
+```
 
 En tant qu'utilisateur <tt>sc-tvheadend</tt> faire un premier test manuel:
-<pre>$ sudo su -s /bin/bash sc-tvheadend -c '~/bin/zap2xml.sh'</pre>
+```
+$ sudo su -s /bin/bash sc-tvheadend -c '~/bin/zap2xml.sh'
+```
 
 Créer une tâche quotidienne dans la DSM qui s'exécutera tout juste avant la tâche de mise à jour d'EPG spécifique à <tt>tvheadend</tt> (00:05 et 12:05):
 * Tâche: <tt>zap2xml</tt>
@@ -201,13 +203,13 @@ Ajuster le chemin vers les icônes pour <tt>file://usr/local/tvheadend/.xmltv/</
 <br>[[File:tvheadend-synology-icones-config-general.png]]
 
 Ajouter un nouveau "<tt>EPG Grabber Module</tt>" en téléchargeant <tt>tv-grab-file</tt> et le rendre exécutable puis recharger TVHeadend:
-<pre>
+```
 $ sudo wget https://raw.githubusercontent.com/Rigolo/tv-grab-file/master/tv_grab_file -P /var/packages/tvheadend/target/bin
 $ sudo chown sc-tvheadend:tvheadend /var/packages/tvheadend/target/bin/tv_grab_file
 $ sudo chmod 755 /var/packages/tvheadend/target/bin/tv_grab_file
 $ sudo ln -s /var/packages/tvheadend/target/bin/tv_grab_file /usr/local/bin/tv_grab_file
 $ sudo synoservice --restart pkgctl-tvheadend
-</pre>
+```
 
 <br>Aller dans l'interface de configuration de <tt>TVheadend</tt> dans la section "<tt>Collecteur d'EPG</tt>":
 [[File:tvheadend-CollecteurEPG-Menu.png]]
