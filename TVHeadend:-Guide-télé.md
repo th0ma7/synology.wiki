@@ -157,7 +157,7 @@ $ sudo mkdir --mode=0755 ~sc-tvheadend/.xmltv ~sc-tvheadend/cache
 $ sudo chown sc-tvheadend:tvheadend ~sc-tvheadend/.xmltv ~sc-tvheadend/cache
 ```
 
-Créer un script d'exécution <tt>~sc-tvheadend/bin/zap2xml.sh</tt> afin d'acquérir l'environnement Perl et de télécharger 15 jours de guide télé.  Utiliser votre nom d'utilisateur (<tt>user</tt>) et mot de passe (<tt>passwd</tt>) de votre compte tvlistings.zap2it.com:
+Créer un script d'exécution <tt>~sc-tvheadend/bin/zap2xml.sh</tt> afin d'acquérir l'environnement Perl et de télécharger 15 jours de guide télé.  Utiliser votre nom d'utilisateur (`<user>`) et mot de passe (`<passwd>`) de votre compte tvlistings.zap2it.com:
 * On télécharge 15 jours dans le but que Kodi soit toujours en mesure d'avoir accès à un minimum de 14 jours dans le guide horaire
 ```
 #!/bin/sh
@@ -182,9 +182,9 @@ En tant qu'utilisateur <tt>sc-tvheadend</tt> faire un premier test manuel:
 $ sudo su -s /bin/bash sc-tvheadend -c '~/bin/zap2xml.sh'
 ```
 
-Créer une tâche quotidienne dans la DSM qui s'exécutera tout juste avant la tâche de mise à jour d'EPG spécifique à <tt>tvheadend</tt> (00:05 et 12:05):
-* Tâche: <tt>zap2xml</tt>
-* Utilisateur: <tt>root</tt>
+Créer une tâche quotidienne dans la DSM qui s'exécutera tout juste avant la tâche de mise à jour d'ÉPG spécifique à <tt>tvheadend</tt> (00:05 et 12:05):
+* Tâche: `zap2xml`
+* Utilisateur: `root`
 * Jours: Quotidienne
 * Début: 00:00
 * Fréquence: 12h
