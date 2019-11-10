@@ -234,24 +234,23 @@ Dans la section "Internal Grabber Settings" ajuster la tâche quotidienne à une
 ```
 <img src="https://github.com/th0ma7/synology/blob/master/images/tvheadend-configuration-epg-modules_epg-internal_grabber.png">
 
-Aller dans l'interface de configuration de <tt>TVheadend</tt> dans la section "<tt>EPG Grabber Module</tt>":
+Accéder à la section "<tt>EPG Grabber Module</tt>":
 <br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-menu-configuration-epg-modules_epg.png)
 
 Trouver le module nommé "<tt>tv_grab_file is a simple grabber that just read the ~/.xmltv/tv_grab_file.xmltv file</tt>":
-<br>[[File:tv_grab_file-module.png|tv_grab_file-module.png]]
+<br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-configuration-epg-modules_epg-tv_grab_file.png)
 
 Cocher/activer les options suivantes:
-* Enabled: coché
-* Priority: 1
-* Channel numbers (heuristic): Only digits
-[[File:Tv_grab_file-Enabled.png|Tv_grab_file-Enabled.png]]
+* Activé: coché
+* Priorité: 1
+* Numéro de la chaîne (heuristique): Only digits
+<br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-configuration-epg-modules_epg-tv_grab_file-settings.png)
 
-Forcer l'exécution des "<tt>EPG Grabber Module</tt>":
-<br>[[File:Re-runInternalEPGgrabbers.png|Re-runInternalEPGgrabbers.png]]
+Ensuite forcer une première exécution des collecteurs d'ÉPG via le bouton "`Relancer l'acquisition EPG interne`":
+<br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-configuration-epg-modules_epg-run_internal_grabbers.png)
 
-Accéder à la section <tt>Chaines</tt> et configurer chaque poste afin d'associer une "Source de l'EPG" correspondante
-* '''Synology: ''' Associer manuellement les chaînes en complétant le chemin avec le nom de l'icône correspondant au numéro de chaine <tt>.png</tt>
+Accéder à la section "<tt>Chaînes</tt>":
+<br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-menu-configuration-epg-chaines.png)
+
+Configurer chaque poste afin d'associer une "Source de l'EPG" correspondante.  Associer manuellement les chaînes en complétant le chemin avec le nom de l'icône correspondant au numéro de chaine <tt>.png</tt>
 [[File:tvheadend-synology-chaines-icones.png]]
-* '''Ubuntu:''' Les icônes devraient se mettre a jour automatiquement suivant un redémarrage manuel de <tt>tvheadend</tt>
-<pre>$ sudo systemctl restart tvheadend</pre>
-[[File:TVheadend-Channels-Setup.png|TVheadend-Channels-Setup.png]]
