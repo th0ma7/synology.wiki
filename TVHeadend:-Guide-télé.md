@@ -49,7 +49,7 @@ There is NO WARRANTY, to the extent permitted by law.
 
 ## Perl
 Installer le paquet Perl:
-<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-entware-05.png" width="400">
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-perl-01.png" width="400">
 
 **OPTIONNEL:** Effectuer la configuration de base des modules CPAN essentiels
 <pre>
@@ -102,7 +102,7 @@ cpan[*]> quit
 
 # Guide télé et icônes
 
-Voir HOWTO complet à:
+Documentation inspirée de:
 * https://github.com/rocky4546/script.xmltv.tvheadend/wiki/Guide:-How-to-Setup-XMLTV-for-TVHeadEnd
 * https://tvheadend.org/boards/4/topics/10322
 
@@ -111,7 +111,7 @@ Se créer un compte à:
 * https://tvlistings.zap2it.com/?aid=gapzap
 
 Se créer une liste de favoris correspondant à nos chaînes télé captées via notre antenne (ceci permet de réduire le téléchargement et réduit l'impact au site web):
-<br>[[File:tvlisting.zap2it-favoris.png|800px]]
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/tvlisting.zap2it-favoris.png" width="800">
 
 ## zap2xml: Synology
 ### Installation des dépendances
