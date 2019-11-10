@@ -187,18 +187,19 @@ Via le panneau de configuration -> Planificateur de tâches, créer une tâche q
 * Tâche: `zap2xml`
 * Utilisateur: `root`
 * Jours: Quotidienne
-* Début: 05:00
-* Fréquence: 12h
+* Début: 08:00
+* Fréquence: Toutes les 12 heures
 * Tâche: `sudo su -s /bin/bash sc-tvheadend -c '~/bin/zap2xml.sh'`
 
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-01.png" width="300">
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-02.png" width="300">
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-03.png" width="300">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-01.png" width="250">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-02.png" width="250">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-03.png" width="250">
 
-## TVHeadend</tt> - EPG Grabber
+## TVHeadend - Collecteur d'ÉPG
 
 Documentation générale:
 * https://docs.tvheadend.org/webui/config_epggrab/
+
 <br>Dans la section <tt>Configuration</tt> -> <tt>General</tt> -> <tt>Base</tt>:
 <br>[[File:tvheadend-Configuration-General-Base-Menu.png]]
 
