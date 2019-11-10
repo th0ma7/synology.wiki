@@ -113,12 +113,8 @@ Se créer un compte à:
 Se créer une liste de favoris correspondant à nos chaînes télé captées via notre antenne (ceci permet de réduire le téléchargement et réduit l'impact au site web):
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/tvlisting.zap2it-favoris.png" width="800">
 
-## zap2xml: Synology
+## zap2xml
 ### Installation des dépendances
-Redémarrer <tt>tvheadend</tt>:
-<pre>
-$ sudo synoservice --start pkgctl-tvheadend
-</pre>
 Réexécuter la configuration CPAN pour l'utilisateur <tt>sc-tvheadend</tt>:
 <pre>
 $ sudo su -s /bin/bash sc-tvheadend -c 'PATH=$PATH:/opt/bin cpan'
@@ -143,24 +139,26 @@ cpan[2]> install JSON
 cpan[3]> install LWP::Protocol::https
 cpan[4]> quit
 </pre>
+
+### <tt>zap2xml.pl</tt>
 Télécharger le script perl <tt>zap2xml.pl</tt> et le déposer dans le compte <tt>sc-tvheadend</tt> à partir du site:
 * http://zap2xml.awardspace.info/
-* zap2xml@gmail.com
+
 '''NOTE:''' L'adresse exacte de téléchargement varie en fonction des révisions
 <pre>
-$ sudo curl -o ~sc-tvheadend/bin/zap2xml.pl http://phatic.ml/?h=1gvu9iy
+$ sudo curl -o ~sc-tvheadend/bin/zap2xml.pl http://phatic.ml/?h=114b1dm
 $ sudo chmod 0755 ~sc-tvheadend/bin/zap2xml.pl
 $ sudo chown sc-tvheadend:tvheadend ~sc-tvheadend/bin/zap2xml.pl
 </pre>
 
-Créer le répertoire ~sc-tvheadend/.xmltv:
+Créer le répertoire <tt>~sc-tvheadend/.xmltv</tt> et <tt>~sc-tvheadend/cache</tt>:
 <pre>
 $ sudo mkdir --mode=0755 ~sc-tvheadend/.xmltv ~sc-tvheadend/cache
 $ sudo chown sc-tvheadend:tvheadend ~sc-tvheadend/.xmltv ~sc-tvheadend/cache
 </pre>
 
-Créer un script d'exécution <tt>~sc-tvheadend/bin/zap2xml.sh</tt> afin d'acquérir l'environnement Perl et de télécharger 15 jours de guide télé:
-* On télécharge 15 jours dans le but que Kodi soit toujour en mesure d'avoir accès à 14 jours pleins d'information dans le guide horaire
+Créer un script d'exécution <tt>~sc-tvheadend/bin/zap2xml.sh</tt> afin d'acquérir l'environnement Perl et de télécharger 15 jours de guide télé.  Utiliser votre nom d'utilisateur (<tt>user</tt>) et mot de passe (<tt>passwd</tt>) de votre compte tvlistings.zap2it.com:
+* On télécharge 15 jours dans le but que Kodi soit toujours en mesure d'avoir accès à un minimum de 14 jours dans le guide horaire
 <pre>
 #!/bin/sh
 
@@ -170,7 +168,7 @@ PERL_LOCAL_LIB_ROOT="/var/packages/tvheadend/target/perl5${PERL_LOCAL_LIB_ROOT:+
 PERL_MB_OPT="--install_base \"/var/packages/tvheadend/target/perl5\""; export PERL_MB_OPT;
 PERL_MM_OPT="INSTALL_BASE=/var/packages/tvheadend/target/perl5"; export PERL_MM_OPT;
 
-~/bin/zap2xml.pl -U -u th0ma7@gmail.com -p 9O08CwFAfgnUAu2O -d 15 -c ~/cache -o ~/.xmltv/tv_grab_file.xmltv -l fr -I -i ~/.xmltv 
+~/bin/zap2xml.pl -U -u <user> -p <passwd> -d 15 -c ~/cache -o ~/.xmltv/tv_grab_file.xmltv -l fr -I -i ~/.xmltv 
 </pre>
 
 Ajuster les permissions du script d'exécution:
