@@ -1,9 +1,12 @@
 # Installation des dépendances
+
+**SynoCommunity**
+
 Ajouter la source de paquets:
-* http://packages.synocommunity.com
-* https://tvheadend.org/projects/tvheadend/wiki/Download
-* http://syno.dierkse.nl/
-* https://tvheadend.org/boards/5/topics/27780
+* Name: `SynoCommunity`
+* Location: `http://packages.synocommunity.com`
+
+Liste des paquets disponible ici:  https://synocommunity.com/packages
 
 <img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-add_source-synocommunity.png" width="600">
 
