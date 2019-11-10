@@ -182,15 +182,18 @@ En tant qu'utilisateur <tt>sc-tvheadend</tt> faire un premier test manuel:
 $ sudo su -s /bin/bash sc-tvheadend -c '~/bin/zap2xml.sh'
 ```
 
-Créer une tâche quotidienne dans la DSM qui s'exécutera tout juste avant la tâche de mise à jour d'ÉPG spécifique à <tt>tvheadend</tt> (00:05 et 12:05):
+### Planificateur de tâches
+Via le panneau de configuration -> Planificateur de tâches, créer une tâche quotidienne dans la DSM qui s'exécutera tout juste avant la tâche de mise à jour d'ÉPG spécifique à <tt>tvheadend</tt>:
 * Tâche: `zap2xml`
 * Utilisateur: `root`
 * Jours: Quotidienne
-* Début: 00:00
+* Début: 05:00
 * Fréquence: 12h
-[[File:synology-DSM-zap2xml-01.png|400px]]
-&nbsp;[[File:synology-DSM-zap2xml-02.png|400px]]
-&nbsp;[[File:synology-DSM-zap2xml-03.png|400px]]
+* Tâche: `sudo su -s /bin/bash sc-tvheadend -c '~/bin/zap2xml.sh'`
+
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-01.png" width="300">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-02.png" width="300">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-03.png" width="300">
 
 ## TVHeadend</tt> - EPG Grabber
 
