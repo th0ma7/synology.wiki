@@ -5,17 +5,17 @@ Ajouter la source de paquets:
 * http://syno.dierkse.nl/
 * https://tvheadend.org/boards/5/topics/27780
 
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-synocommunity-add_source.png" width="600">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-add_source-synocommunity.png" width="600">
 
 ## Entware
 Le paquet Entware permet d'installer un système de paqets parallèle utilisant la ligne de commande via l'outil opkg.  Avec ce système il nous sera ensuite possible d'installer d'autres paquets autrement non-disponibles.
 
 Installer le paquet Entware:
-<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-package-entware-01.png" width="400">
-<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-package-entware-02.png" width="350">
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-package-entware-03.png" width="350">
-<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-package-entware-04.png" width="350">
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-package-entware-05.png" width="350">
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-entware-01.png" width="400">
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-entware-02.png" width="350">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-entware-03.png" width="350">
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-entware-04.png" width="350">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-entware-05.png" width="350">
 
 ## Make
 Mettre à jour la liste des paquets:
@@ -49,9 +49,9 @@ There is NO WARRANTY, to the extent permitted by law.
 
 ## Perl
 Installer le paquet Perl:
-<br>[[File:synology-perl-01.png|400px]]
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-entware-05.png" width="400">
 
-OPTIONNEL: Effectuer la configuration de base des modules CPAN essentiels:
+**OPTIONNEL:** Effectuer la configuration de base des modules CPAN essentiels
 <pre>
 $ export PATH=$PATH:/opt/bin
 $ cpan
