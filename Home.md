@@ -19,7 +19,7 @@ La solution qui suit représente l'ensemble du matériel utilisé afin de rempla
 ## Antennes
 Étant donné le positionnement de ma demeure j'ai besoin d'utiliser un antenne unidirectionnelle pointée dans une direction précise afin d'être en mesure de capter certaines chaînes en particulier (i.e. Télé-Québec et TVA à partir de la rive-sud de Montréal).  En contre-partie une antenne omnidirectionnelle me permet de capter les autres chaînes disponibles aux alentours.  Il m'aurait même été possible d'ajouter une seconde antenne unidirectionnelle pointée vers les USA afin de capter d'autres chaînes plus éloignées (i.e. FOX).
 
-Mes antennes sont installées directement dans mon grenier.  Mes tests effectués confirme qu'il est primordial d'utiliser du câblage coaxial (i.e. quadruple protections) avec des embouts de bonne qualité sans quoi il y a une forte perte de signal (ce qui peut faire toute la différence lors de mauvais temps).
+Mes antennes sont installées directement dans mon grenier.  Mes tests effectués confirme qu'il est primordial d'utiliser du câblage coaxial quadruple protections avec des embouts de bonne qualité sans quoi s'en suit une perte de signal importante (ce qui peut faire toute la différence en fonction de la météo).
 
 * [Antenne omnidirectionnelle](https://www.amazon.ca/-/fr/gp/product/B01MTVVTSY/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1) avec [kit de montage](https://www.amazon.ca/-/fr/gp/product/B003D1QPHK/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
 
