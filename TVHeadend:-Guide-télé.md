@@ -1,12 +1,18 @@
 # Installation des dépendances
 
+**Community Package Hub 0.3**
+* Name: `CPH`
+* Location: ` https://www.cphub.net`
+
+Liste des paquets disponible:  https://www.cphub.net/?id=37
+
 **SynoCommunity**
 
 Ajouter la source de paquets:
 * Name: `SynoCommunity`
 * Location: `http://packages.synocommunity.com`
 
-Liste des paquets disponible ici:  https://synocommunity.com/packages
+Liste des paquets disponible:  https://synocommunity.com/packages
 
 <img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-add_source-synocommunity.png" width="600">
 
