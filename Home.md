@@ -66,8 +66,8 @@ Au niveau des disques durs c'est vraiment juste une question de quantité d'espa
 ## Clients
 L'utilisation de Kodi à titre de client rend la chose plutôt aisée: tous ont alors une apparence, une méthode de navigation et un contenu similaire.  Kodi est compatible sous Linux, Android et bien d'autres plateformes.  Mon choix s'est arrêté sur l'Amazon Fire TV Stick 4K, principalement dû à une vente éclair à 50% du prix régulier.  Je dois admettre qu'il s'agit d'un appareil très discret et très performant.  J'ai cependant rencontré des latences par moment chose qui a été entièrement réglé par l'ajout d'adaptateurs Ethernet afin de câbler le périphérique à mon réseau local plutôt que d'utiliser mon WIFI.
 
-<img src="https://github.com/th0ma7/synology/blob/master/images/fireTV.jpg" width="250">
-<img src="https://github.com/th0ma7/synology/blob/master/images/fireTV-network.jpg" width="250">
+<img src="https://github.com/th0ma7/synology/blob/master/images/fireTV.jpg" width="150">
+<img src="https://github.com/th0ma7/synology/blob/master/images/fireTV-network.jpg" width="100">
 
 Je complète mon offre de service à l'aide d'un abonnement à ici.tou.tv conjointement à Netflix.  Pour la location vidéo j'utilise plutôt Cinéplex Store conjointement à ma Google Chromecast.
 
