@@ -43,7 +43,21 @@ $ sudo apt install kodi kodi-pvr-hts
 </pre>
 
 # Configuration
-## Durée du guide
+## Région et Langue
+Accéder aux paramètres de Kodi:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametres.png" width="200">
+
+Aller à la section `Interface`:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametre-interface.png" width="400">
+
+Dans l'onglet `Région` ajuster les paramètres suivants en fonction de vos besoins:
+* Langue: `French (Canada)`
+* Pays: `Canada`
+* Fuseau horaire: `America/Toronro`
+* Utiliser le format 12 ou 24 heures: `Régional (horloge 24 heures)`
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametre-interface-region_heure_langue.png" width="400">
+
+## Durée du guide (14 jours)
 Accéder aux paramètres de Kodi:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametres.png" width="200">
 
