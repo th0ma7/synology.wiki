@@ -1,4 +1,6 @@
 # Installation des dépendances
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-icon.png" width="80">
+
 Ajouter des canaux de distribution de paquets à partir des paramètres du Centre de paquets:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-parametres.png" width="400">
 
