@@ -70,11 +70,11 @@ Sélectionner `Kodi Add-on repository`:
 
 Installer le client `TVheadend HTSP Client` sous la rubrique `Clients de numériscope`.
 
-Configurer -> Paramètres de connexion
-* Nom d'hôte ou adresse IP de TVHeadend: 192.168.80.10
-Configurer -> Paramètres de minuterie
-* Durée de vie par défaut: 1 mois
-* Détection des doublons: Enregistrer si le numéro d'épisode diffère
+Une fois l'installation complétée accéder à la configuration:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-addiciel-tvheadend-configuration.png" width="400">
+
+Ajuster l'adresse IP afin de pointer vers votre serveur TVHeadend sur votre réseau local:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-addiciel-tvheadend-configuration-connexion.png" width="400">
 
 ## Durée du guide (14 jours)
 Accéder aux paramètres de Kodi:
@@ -96,6 +96,7 @@ Effacer le guide?!? (à confirmer)
 
 ## Erreur ÉPG
 Dans certains cas on obtient une erreur de téléchargement du guide (ÉPG).  L'activation de l'option de "<tt>Transfert asynchrone de l'ÉGP</tt>" dans les paramètres avancés du client TVheadend HTSP de Kodi règle le problème.
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-addiciel-tvheadend-configuration-avance-async_EPG.png" width="400">
 
 Fichier jouraux du client Kodi lorsque le problème survient:
 <pre>
