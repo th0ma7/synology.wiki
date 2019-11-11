@@ -14,16 +14,24 @@ Pour ce faire la documentation qui suit vise à utiliser:
 * solution multi-plateforme permettant de visionner la télé et programmer les enregistrements
 
 # Solution
-La solution qui suit représente l'ensemble du matériel utilisé afin de remplacer en totalité mon câblodistributeur.  Les liens vers les détails pour achat ne sont qu'à titre de référence puisque dans bien des prix sont plus avantageux chez d'autres détaillants.
+La solution qui suit représente l'ensemble du matériel utilisé afin de remplacer en totalité mon câblodistributeur.  Les liens vers les détails pour achats ne sont qu'à titre de référence puisque dans bien des prix sont plus avantageux chez d'autres détaillants.
 
 ## Antennes
-Étant donné le positionnement de ma demeure j'ai besoin d'utiliser un antenne unidirectionnelle pointée dans une direction précise afin d'être en mesure de capter certaines chaînes en particulier (i.e. Télé-Québec et TVA).  En contre-partie une antenne omnidirectionnelle me permet de capter les autres chaînes disponibles aux alentours.
+Étant donné le positionnement de ma demeure j'ai besoin d'utiliser un antenne unidirectionnelle pointée dans une direction précise afin d'être en mesure de capter certaines chaînes en particulier (i.e. Télé-Québec et TVA à partir de la rive-sud de Montréal).  En contre-partie une antenne omnidirectionnelle me permet de capter les autres chaînes disponibles aux alentours.  Il m'aurait même été possible d'ajouter une seconde antenne unidirectionnelle pointée vers les USA afin de capter d'autres chaînes plus éloignées (i.e. FOX).
+
+Mes antennes sont installées directement dans mon grenier.  Mes tests effectués confirme qu'il est primordial d'utiliser du câblage coaxial (i.e. quadruple protections) avec des embouts de bonne qualité sans quoi il y a une forte perte de signal (ce qui peut faire toute la différence lors de mauvais temps).
 
 * [Antenne omnidirectionnelle](https://www.amazon.ca/-/fr/gp/product/B01MTVVTSY/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1) avec [kit de montage](https://www.amazon.ca/-/fr/gp/product/B003D1QPHK/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
 * [Antenne unidirectionnelle](https://www.amazon.ca/-/fr/gp/product/B01KUXVKK0/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
 * [Câblage quadruple protections type RG 6/U 18 AWG](https://www.amazon.ca/-/fr/gp/product/B0069F4H3G/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1)
 * [Outils de fixation](https://www.amazon.ca/-/fr/gp/product/B00ABTG2HA/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1) pour câblage coaxial
+
 ## Serveur
+Qui dit 2x antennes = coupleur de signal: **FAUX**
+
+J'ai effectué plusieurs tests afin de jumeler le signal de mes 2x antennes avec plusieurs coupleurs disponibles.  À tout coup la chaîne TVA à 195MHz s'est retrouvée filtrée rendant caduque la vocation même de la seconde antenne.
+Utiliser qu'un seul syntoniseur s'est donc avéré impossible.  L'achat d'un second syntoniseur m'a permis de régler l'enjeu tout en profitant de la pleine puissance du signal à chaque antenne.
+
 * 1x Syntoniseur [SiliconDust Hdhr5–4US HDHomeRun Connect Quatro](https://www.amazon.ca/-/fr/SiliconDust-Hdhr5-4US-HDHomeRun-coupante-t%C3%A9l%C3%A9vision/dp/B078LH47CD)
 * 1x Syntoniseur [SiliconDust Hdhr5–2US HDHomeRun Connect Duo](https://www.amazon.ca/SiliconDust-HDHomeRun-Connect-2-tuner-Hdhr5-2US/dp/B076FNSM6B)
 * 1x NAS [Synology DS918+](https://www.amazon.ca/Synology-NAS-DiskStation-4-bay-DDR3L/dp/B075N1Z9LT)
