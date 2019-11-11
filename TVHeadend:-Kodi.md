@@ -55,7 +55,8 @@ Dans l'onglet `Région` ajuster les paramètres suivants en fonction de vos beso
 * Pays: `Canada`
 * Fuseau horaire: `America/Toronro`
 * Utiliser le format 12 ou 24 heures: `Régional (horloge 24 heures)`
-<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametre-interface-region_heure_langue.png" width="400">
+
+<img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametre-interface-region_heure_langue.png" width="400">
 
 ## Durée du guide (14 jours)
 Accéder aux paramètres de Kodi:
