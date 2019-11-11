@@ -44,7 +44,7 @@ Pour ma solution désirée il m'est essentiel d'avoir la capacité d'enregistrer
 ## Serveur
 Il y a un peu plus d'un an j'ai fait le choix de ne pas renouveler mon PC et d'opter plutôt vers un NAS polyvalent permettant notamment de faire de la virtualisation.  Mon choix s'est arrêté sur le modèle DS918+, un bête permettant d'augmenter la mémoire jusqu'à 16GB et d'y greffer 2x NVMe afin de profiter pleinement d'optimisations I/O en lecture/écriture.  Pour une utilisation NAS plus commune je recommande les modèles DS218, DS218+, DS418, DS418play ou DS718+ avec un minimum de 2GB.  Optionnellement je recommande 4GB pour activer la fonctionnalité `Timeshift` de TVHeadend.
 
-Au niveau des disques durs c'est vraiment juste une question de quantité d'espace requis et de fenêtre d'opportunité.  L'écart de prix entre une taille et une autre est parfois dérisoire.  L'utilisation de 4x disques plutôt que deux permet un débit théorique plus élevé au détriment d'un calcul de parité (> utilisation CPU).  Le choix de disques type "`NAS`" est un choix judicieux compte-tenu du type d'utilisation ciblé (ex: Western Digital WD Red).
+Au niveau des disques durs c'est vraiment juste une question de quantité d'espace requis et de fenêtre d'opportunité.  L'écart de prix entre une taille et une autre est parfois dérisoire.  L'utilisation de 4x disques plutôt que deux permet un débit théorique plus élevé au détriment d'un calcul de parité (> % utilisation CPU).  Le choix de disques type "`NAS`" est un choix judicieux compte-tenu du type d'utilisation ciblé (ex: Western Digital WD Red).
 
 * 1x NAS [Synology DS918+](https://www.amazon.ca/Synology-NAS-DiskStation-4-bay-DDR3L/dp/B075N1Z9LT)
 * Expension 16GB [DDR3 1866 MHz PC3–14900](https://www.amazon.ca/-/fr/gp/product/B01LZ538E2/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
@@ -54,7 +54,14 @@ Au niveau des disques durs c'est vraiment juste une question de quantité d'espa
 * TVHeadend 4.3+
 
 ## Clients
+L'utilisation de Kodi à titre de client rend la chose plutôt aisée: tous ont alors une apparence, une méthode de navigation et un contenu similaire.  Kodi est compatible sous Linux, Android et bien d'autres plateformes.  Mon choix s'est arrêté sur l'Amazon Fire TV Stick 4K, principalement dû à une vente éclair à 50% du prix régulier.  Je dois admettre qu'il s'agit d'un appareil très discret et très performant.  J'ai cependant rencontré des latences par moment chose qui a été entièrement réglé par l'ajout d'adaptateurs Ethernet afin de câbler le périphérique à mon réseau local plutôt que d'utiliser mon WIFI.
+
+Je complète mon offre de service à l'aide d'un abonnement à ici.tou.tv conjointement à Netflix.  Pour la location vidéo j'utilise plutôt Cinéplex Store conjointement à ma Google Chromecast.
+
 * 2x [Amazon Fire TV Stick 4K](https://www.amazon.ca/-/fr/gp/product/B079QH9GG7/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
 * 2x [Adaptateur Ethernet Amazon pour appareils FireTV](https://www.amazon.ca/-/fr/gp/product/B01LXP5TXI/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
+* 1x Google Chromecast
 * Kodi + Addiciel TVHeadend
-* ici.tou.tv + Netflix
+* ici.tou.tv + Netflix + Cinéplex Store
+
+S'en suit une solution 100% légale avec aucune utilisation d'IPTV provenant de sites douteux en ligne.  De plus, l'abonnement à ici.tou.tv permet de contribuer au développement et financement de la télévision d'ici.
