@@ -26,14 +26,22 @@ Mes antennes sont installées directement dans mon grenier.  Mes tests effectué
 * [Câblage quadruple protections type RG 6/U 18 AWG](https://www.amazon.ca/-/fr/gp/product/B0069F4H3G/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1)
 * [Outils de fixation](https://www.amazon.ca/-/fr/gp/product/B00ABTG2HA/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1) pour câblage coaxial
 
-## Serveur
+## Syntoniseur
 Qui dit 2x antennes = coupleur de signal: **FAUX**
 
 J'ai effectué plusieurs tests afin de jumeler le signal de mes 2x antennes avec plusieurs coupleurs disponibles.  À tout coup la chaîne TVA à 195MHz s'est retrouvée filtrée rendant caduque la vocation même de la seconde antenne.
 Utiliser qu'un seul syntoniseur s'est donc avéré impossible.  L'achat d'un second syntoniseur m'a permis de régler l'enjeu tout en profitant de la pleine puissance du signal à chaque antenne.
 
+Lors de ma première tentative j'ai opté pour un [Hauppauge WinTV Dual-Tuner HD](https://www.amazon.ca/-/fr/HAUPPAUGE-WinTV-DualHD-Double-Tuner-Windows/dp/B0787JFGWM).  J'ai eu beaucoup de difficulté à faire fonctionner le tout sur mon NAS Synology puisque les pilotes ne sont pas disponibles dans la DSM 6.x pour ce modèle de syntoniseur.  Des modules pré-compilés sont disponibles [ici](https://github.com/th0ma7/synology/tree/master/hauppauge).
+
+Mon choix s'est ensuite tourné vers SiliconDust HDHomeRun Connect Duo/Quatro.  Cette fois ce fût un succès immédiat:  TVHEadend reconnaît automatiquement les syntoniseurs!  En plus d'être reconnus nativement par certains périphériques intelligents, il nous est aussi possible d'y accéder avec un simple navigateur.  De très loin la solution que je recommande.
+
+Pour ma solution désirée il m'est essentiel d'avoir la capacité d'enregistrer et écouter plusieurs postes simultanément.  L'utilisation d'un modèle Duo ou mieux, Quatro permet alors de faire jusqu'à 4x opérations lecture/enregistrement en simultané.
+
 * 1x Syntoniseur [SiliconDust Hdhr5–4US HDHomeRun Connect Quatro](https://www.amazon.ca/-/fr/SiliconDust-Hdhr5-4US-HDHomeRun-coupante-t%C3%A9l%C3%A9vision/dp/B078LH47CD)
 * 1x Syntoniseur [SiliconDust Hdhr5–2US HDHomeRun Connect Duo](https://www.amazon.ca/SiliconDust-HDHomeRun-Connect-2-tuner-Hdhr5-2US/dp/B076FNSM6B)
+
+## Serveur
 * 1x NAS [Synology DS918+](https://www.amazon.ca/Synology-NAS-DiskStation-4-bay-DDR3L/dp/B075N1Z9LT)
 * Expension 16GB [DDR3 1866 MHz PC3–14900](https://www.amazon.ca/-/fr/gp/product/B01LZ538E2/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
 * 2x [Intel SSD Série 660p 256GB](https://www.amazon.ca/Intel-Ssd660p-SER-512GB-M-2-PCIE3-0-X4-3d2qlc/dp/B07GBKQ9ST?ref_=ast_bbp_dp)
