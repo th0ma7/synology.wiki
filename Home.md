@@ -9,23 +9,16 @@ Le projet consiste à être en mesure de se déconnecter des fournisseurs de câ
 
 # Stratégie
 Pour ce faire la documentation qui suit vise à utiliser:
-* un NAS Synology à titre de serveur de streaming et d'enregistrement télé
-* périphérique(s) de capture (DVB) avec antenne(s) télé HD numérique(s)
-* périphériques portables pour visionner la télé et programmer les enregistrements
+* un NAS à titre de serveur de streaming et d'enregistrement télé
+* syntoniseur(s) DVB avec antenne(s) télé HD numérique(s)
+* solution multi-plateforme permettant de visionner la télé et programmer les enregistrements
 
 # Solution
-## Serveur
-* NAS Synology DS918+
-* 2x antennes (1x unidirectionnelle + 1x omnidirectionnelle)
-* 2x syntoniseur numérique haute définition (SiliconDust HDHomeRun Connect Duo/Quatro 2/4-tuner)
-* TVHeadend 4.3+
-## Clients
-* 2x Amazon FireTV 4K + Téléphones/Tablettes Android
-* Kodi + Addiciel TVHeadend
-* ici.tou.tv + Netflix
+La solution qui suit représente l'ensemble du matériel utilisé afin de remplacer en totalité mon câblodistributeur.  Les liens vers les détails pour achat ne sont qu'à titre de référence puisque dans bien des prix sont plus avantageux chez d'autres détaillants.
 
-# Détails
 ## Antennes
+Étant donné le positionnement de ma demeure j'ai besoin d'utiliser un antenne unidirectionnelle pointée dans une direction précise afin d'être en mesure de capter certaines chaînes en particulier (i.e. Télé-Québec et TVA).  En contre-partie une antenne omnidirectionnelle me permet de capter les autres chaînes disponibles aux alentours.
+
 * [Antenne omnidirectionnelle](https://www.amazon.ca/-/fr/gp/product/B01MTVVTSY/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1) avec [kit de montage](https://www.amazon.ca/-/fr/gp/product/B003D1QPHK/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
 * [Antenne unidirectionnelle](https://www.amazon.ca/-/fr/gp/product/B01KUXVKK0/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
 * [Câblage quadruple protections type RG 6/U 18 AWG](https://www.amazon.ca/-/fr/gp/product/B0069F4H3G/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1)
@@ -35,3 +28,12 @@ Pour ce faire la documentation qui suit vise à utiliser:
 * 1x Syntoniseur [SiliconDust Hdhr5–2US HDHomeRun Connect Duo](https://www.amazon.ca/SiliconDust-HDHomeRun-Connect-2-tuner-Hdhr5-2US/dp/B076FNSM6B)
 * 1x NAS [Synology DS918+](https://www.amazon.ca/Synology-NAS-DiskStation-4-bay-DDR3L/dp/B075N1Z9LT)
 * Expension 16GB [DDR3 1866 MHz PC3–14900](https://www.amazon.ca/-/fr/gp/product/B01LZ538E2/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
+* 2x [Intel SSD Série 660p 256GB](https://www.amazon.ca/Intel-Ssd660p-SER-512GB-M-2-PCIE3-0-X4-3d2qlc/dp/B07GBKQ9ST?ref_=ast_bbp_dp)
+* 4x [Western Digidal WD Red NAS Hard Drive 3.0TB ](https://www.amazon.ca/WD-Red-NAS-Twister-3TB/dp/B008JJLW4M?ref_=ast_bbp_dp)
+* Synology DSM 6.x
+* TVHeadend 4.3+
+## Clients
+* 2x [Amazon Fire TV Stick 4K](https://www.amazon.ca/-/fr/gp/product/B079QH9GG7/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
+* 2x [Adaptateur Ethernet Amazon pour appareils FireTV](https://www.amazon.ca/-/fr/gp/product/B01LXP5TXI/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
+* Kodi + Addiciel TVHeadend
+* ici.tou.tv + Netflix
