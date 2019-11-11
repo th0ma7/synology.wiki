@@ -42,15 +42,18 @@ Installer Kodi (installera automatiquement kodi-inputstream-adaptive):
 $ sudo apt install kodi kodi-pvr-hts
 </pre>
 
-## Dépannage
-### Icônes
+# Configuration
+## Durée du guide
+
+# Dépannage
+## Icônes
 Pour effacer les icônes (force un re-téléchargement au démarrage subséquent):
 <pre>$ rm $HOME/.kodi/userdata/Thumbnails/*/*.png</pre>
 
 Effacer le guide?!? (à confirmer)
 <pre>$ rm $HOME/.kodi/userdata/Database/Textures13.db</pre>
 
-### Erreur ÉPG
+## Erreur ÉPG
 Dans certains cas on obtient une erreur de téléchargement du guide (ÉPG).  L'activation de l'option de "<tt>Transfert asynchrone de l'ÉGP</tt>" dans les paramètres avancés du client TVheadend HTSP de Kodi règle le problème.
 
 Fichier jouraux du client Kodi lorsque le problème survient:
