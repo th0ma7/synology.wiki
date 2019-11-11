@@ -13,14 +13,15 @@ Activer l'option "Kodi label formatting support"
 
 # Kodi - Addiciel: TVHeadend
 
-## Ubuntu
+## Installation
+### Ubuntu
 Contrairement à Android l'addiciel TVHeadend pour Ubuntu est disponible via les canaux APT.  Installer l'addiciel numériscope TVheadend via:
 <pre>
 $ sudo apt update
 $ sudo apt install kodi-pvr-hts
 </pre>
 
-## Android / FireTV
+### Android / FireTV
 Accéder aux paramètres de Kodi:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametres.png" width="200">
 
@@ -32,13 +33,13 @@ Sélectionner `Kodi Add-on repository`:
 
 Installer le client `TVheadend HTSP Client` sous la rubrique `Clients de numériscope`.
 
+# Configuration
 Une fois l'installation complétée accéder à la configuration:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-addiciel-tvheadend-configuration.png" width="400">
 
 Ajuster l'adresse IP afin de pointer vers votre serveur TVHeadend sur votre réseau local:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-addiciel-tvheadend-configuration-connexion.png" width="400">
 
-# Configuration
 ## Durée du guide (14 jours)
 Accéder aux paramètres de Kodi:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametres.png" width="200">
