@@ -42,7 +42,7 @@ Pour ma solution désirée il m'est essentiel d'avoir la capacité d'enregistrer
 * 1x Syntoniseur [SiliconDust Hdhr5–2US HDHomeRun Connect Duo](https://www.amazon.ca/SiliconDust-HDHomeRun-Connect-2-tuner-Hdhr5-2US/dp/B076FNSM6B)
 
 ## Serveur
-Il y a un peu plus d'un an j'ai fait le choix de ne pas renouveler mon PC et d'opter plutôt vers un NAS polyvalent permettant entre-autre de faire de la virtualisation.  Mon choix s'est arrêté sur un bête permettant d'y greffer 2x NVMe de petite taille et ainsi profiter pleinement d'optimisations I/O en lecture/écriture.
+Il y a un peu plus d'un an j'ai fait le choix de ne pas renouveler mon PC et d'opter plutôt vers un NAS polyvalent permettant notamment de faire de la virtualisation.  Mon choix s'est arrêté sur le modèle DS918+, un bête permettant d'augmenter la mémoire jusqu'à 16GB et d'y greffer 2x NVMe afin de profiter pleinement d'optimisations I/O en lecture/écriture.  Pour une utilisation NAS plus commune je recommande plutôt un DS218+, voir un DS718+, avec un minimum de 4GB.
 
 * 1x NAS [Synology DS918+](https://www.amazon.ca/Synology-NAS-DiskStation-4-bay-DDR3L/dp/B075N1Z9LT)
 * Expension 16GB [DDR3 1866 MHz PC3–14900](https://www.amazon.ca/-/fr/gp/product/B01LZ538E2/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
