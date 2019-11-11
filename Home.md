@@ -1,14 +1,16 @@
 # Projet
 Le projet consiste à être en mesure de se déconnecter des fournisseurs de câblodistribution classique.  Les requis sont:
-* Capacité de visionner plusieurs postes télé via antenne(s) numérique(s) HD
-* Capacité d'enregistrer à partir d'une source unique
-* Capacité d'avoir accès à un guide télé de plusieurs jours
+* Capter les postes télé HD numériques via antennes (OTA)
+* Enregistrer et programmer des enregistrements avec un dépôt partagé unique
+* Mettre en veille la lecture en temps réel d'un poste télé en cours (i.e. pause/play)
 * Visionner la télé à partir de divers clients simultanément
+* Visionner les enregistrements à partir d'une source unique via divers clients simultanément
+* Accès à un guide télé sur plusieurs jours
 
 # Stratégie
 Pour ce faire la documentation qui suit vise à utiliser:
 * un NAS Synology à titre de serveur de streaming et d'enregistrement télé
-* périphérique(s) de capture (DVB)
+* périphérique(s) de capture (DVB) avec antenne(s) télé HD numérique(s)
 * périphériques portables pour visionner la télé et programmer les enregistrements
 
 # Solution
