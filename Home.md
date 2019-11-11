@@ -8,7 +8,7 @@ Le projet consiste à être en mesure de se déconnecter des fournisseurs de câ
 # Stratégie
 Pour ce faire la documentation qui suit vise à utiliser:
 * un NAS Synology à titre de serveur de streaming et d'enregistrement télé
-* périphérique(s) de capture (DVB) et/ou IPTV
+* périphérique(s) de capture (DVB)
 * périphériques portables pour visionner la télé et programmer les enregistrements
 
 # Solution
@@ -20,3 +20,4 @@ Pour ce faire la documentation qui suit vise à utiliser:
 ## Clients
 * 2x Amazon FireTV 4K + Téléphones/Tablettes Android
 * Kodi + Addiciel TVHeadend
+* ici.tou.tv + Netflix
