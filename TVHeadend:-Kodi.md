@@ -58,6 +58,24 @@ Dans l'onglet `Région` ajuster les paramètres suivants en fonction de vos beso
 
 <img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametre-interface-region_heure_langue.png" width="400">
 
+## Addiciel: TVHeadend
+Accéder aux paramètres de Kodi:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametres.png" width="200">
+
+Aller à la section `Addiciels`:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametres-addiciels.png" width="400">
+
+Sélectionner `Kodi Add-on repository`:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametres-addiciels-kodi_repo.png" width="400">
+
+Installer le client `TVheadend HTSP Client` sous la rubrique `Clients de numériscope`.
+
+Configurer -> Paramètres de connexion
+* Nom d'hôte ou adresse IP de TVHeadend: 192.168.80.10
+Configurer -> Paramètres de minuterie
+* Durée de vie par défaut: 1 mois
+* Détection des doublons: Enregistrer si le numéro d'épisode diffère
+
 ## Durée du guide (14 jours)
 Accéder aux paramètres de Kodi:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametres.png" width="200">
