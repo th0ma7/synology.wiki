@@ -44,6 +44,14 @@ $ sudo apt install kodi kodi-pvr-hts
 
 # Configuration
 ## Durée du guide
+Accéder aux paramètres de Kodi:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametres.png" width="200">
+
+Aller à la section `Numériscope et télé en direct`:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametres-numeriscope.png" width="400">
+
+Dans l'onglet `Guide` changer le `Jour futurs à afficher` à `14 jours` (doit être ≤ à la durée de l'ÉPG offert dans TVHeadend):
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametres-numeriscope-guide-14jours.png" width="400">
 
 # Dépannage
 ## Icônes
