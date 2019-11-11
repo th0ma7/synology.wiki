@@ -2,7 +2,7 @@
 * http://kodi.wiki/view/Tvheadend
 
 # Serveur TVHeadend
-Accéder aux configurations de base:
+Sur le serveur TVHeadend accéder aux configurations de base:
 <br>![](https://github.com/th0ma7/synology/blob/master/images/tvheadend-menu-configuration-general-base.png)
 
 Dans la section "Web Interface Setting"
