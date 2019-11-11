@@ -42,12 +42,15 @@ Pour ma solution désirée il m'est essentiel d'avoir la capacité d'enregistrer
 * 1x Syntoniseur [SiliconDust Hdhr5–2US HDHomeRun Connect Duo](https://www.amazon.ca/SiliconDust-HDHomeRun-Connect-2-tuner-Hdhr5-2US/dp/B076FNSM6B)
 
 ## Serveur
+Il y a un peu plus d'un an j'ai fait le choix de ne pas renouveler mon PC et d'opter plutôt vers un NAS polyvalent permettant entre-autre de faire de la virtualisation.  Mon choix s'est arrêté sur un bête permettant d'y greffer 2x NVMe de petite taille et ainsi profiter pleinement d'optimisations I/O en lecture/écriture.
+
 * 1x NAS [Synology DS918+](https://www.amazon.ca/Synology-NAS-DiskStation-4-bay-DDR3L/dp/B075N1Z9LT)
 * Expension 16GB [DDR3 1866 MHz PC3–14900](https://www.amazon.ca/-/fr/gp/product/B01LZ538E2/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
-* 2x [Intel SSD Série 660p 256GB](https://www.amazon.ca/Intel-Ssd660p-SER-512GB-M-2-PCIE3-0-X4-3d2qlc/dp/B07GBKQ9ST?ref_=ast_bbp_dp)
+* 2x [Intel NVMe SSD Série 660p 256GB](https://www.amazon.ca/Intel-Ssd660p-SER-512GB-M-2-PCIE3-0-X4-3d2qlc/dp/B07GBKQ9ST?ref_=ast_bbp_dp)
 * 4x [Western Digidal WD Red NAS Hard Drive 3.0TB ](https://www.amazon.ca/WD-Red-NAS-Twister-3TB/dp/B008JJLW4M?ref_=ast_bbp_dp)
 * Synology DSM 6.x
 * TVHeadend 4.3+
+
 ## Clients
 * 2x [Amazon Fire TV Stick 4K](https://www.amazon.ca/-/fr/gp/product/B079QH9GG7/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
 * 2x [Adaptateur Ethernet Amazon pour appareils FireTV](https://www.amazon.ca/-/fr/gp/product/B01LXP5TXI/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
