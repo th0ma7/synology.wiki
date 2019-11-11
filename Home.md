@@ -1,8 +1,9 @@
 # Projet
 Le projet consiste à être en mesure de se déconnecter des fournisseurs de câblodistribution classique.  Les requis sont:
-* Capacité de visionner plusieurs postes télé via antenne HD
+* Capacité de visionner plusieurs postes télé via antenne(s) numérique(s) HD
 * Capacité d'enregistrer à partir d'une source unique
-* Visionner la télé numérique à partir de plusieurs clients en simultannés
+* Capacité d'avoir accès à un guide télé de plusieurs jours
+* Visionner la télé à partir de divers clients simultanément
 
 # Stratégie
 Pour ce faire la documentation qui suit vise à utiliser:
