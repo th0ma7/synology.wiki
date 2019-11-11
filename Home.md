@@ -22,7 +22,13 @@ La solution qui suit représente l'ensemble du matériel utilisé afin de rempla
 Mes antennes sont installées directement dans mon grenier.  Mes tests effectués confirme qu'il est primordial d'utiliser du câblage coaxial (i.e. quadruple protections) avec des embouts de bonne qualité sans quoi il y a une forte perte de signal (ce qui peut faire toute la différence lors de mauvais temps).
 
 * [Antenne omnidirectionnelle](https://www.amazon.ca/-/fr/gp/product/B01MTVVTSY/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1) avec [kit de montage](https://www.amazon.ca/-/fr/gp/product/B003D1QPHK/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
+
+<img src="https://github.com/th0ma7/synology/blob/master/images/antenne-omnidirectionnelle.jpg" width="250">
+
 * [Antenne unidirectionnelle](https://www.amazon.ca/-/fr/gp/product/B01KUXVKK0/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
+
+<img src="https://github.com/th0ma7/synology/blob/master/images/antenne-unidirectionnelle.jpg" width="250">
+
 * [Câblage quadruple protections type RG 6/U 18 AWG](https://www.amazon.ca/-/fr/gp/product/B0069F4H3G/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1)
 * [Outils de fixation](https://www.amazon.ca/-/fr/gp/product/B00ABTG2HA/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1) pour câblage coaxial
 
@@ -38,6 +44,8 @@ Mon choix s'est ensuite tourné vers SiliconDust HDHomeRun Connect Duo/Quatro.  
 
 Pour ma solution désirée il m'est essentiel d'avoir la capacité d'enregistrer et écouter plusieurs postes simultanément.  L'utilisation d'un modèle Duo ou mieux, Quatro permet alors de faire jusqu'à 4x opérations lecture/enregistrement en simultané.
 
+<img src="https://github.com/th0ma7/synology/blob/master/images/hdhomerun.jpeg" width="250">
+
 * 1x Syntoniseur [SiliconDust Hdhr5–4US HDHomeRun Connect Quatro](https://www.amazon.ca/-/fr/SiliconDust-Hdhr5-4US-HDHomeRun-coupante-t%C3%A9l%C3%A9vision/dp/B078LH47CD)
 * 1x Syntoniseur [SiliconDust Hdhr5–2US HDHomeRun Connect Duo](https://www.amazon.ca/SiliconDust-HDHomeRun-Connect-2-tuner-Hdhr5-2US/dp/B076FNSM6B)
 
@@ -45,6 +53,8 @@ Pour ma solution désirée il m'est essentiel d'avoir la capacité d'enregistrer
 Il y a un peu plus d'un an j'ai fait le choix de ne pas renouveler mon PC et d'opter plutôt vers un NAS polyvalent permettant notamment de faire de la virtualisation.  Mon choix s'est arrêté sur le modèle DS918+, un bête permettant d'augmenter la mémoire jusqu'à 16GB et d'y greffer 2x NVMe afin de profiter pleinement d'optimisations I/O en lecture/écriture.  Pour une utilisation NAS plus commune je recommande les modèles DS218, DS218+, DS418, DS418play ou DS718+ avec un minimum de 2GB.  Optionnellement je recommande 4GB pour activer la fonctionnalité `Timeshift` de TVHeadend.
 
 Au niveau des disques durs c'est vraiment juste une question de quantité d'espace requis et de fenêtre d'opportunité.  L'écart de prix entre une taille et une autre est parfois dérisoire.  L'utilisation de 4x disques plutôt que deux permet un débit théorique plus élevé au détriment d'un calcul de parité (> % utilisation CPU).  Le choix de disques type "`NAS`" est un choix judicieux compte-tenu du type d'utilisation ciblé (ex: Western Digital WD Red).
+
+<img src="https://github.com/th0ma7/synology/blob/master/images/ds918.jpg" width="250">
 
 * 1x NAS [Synology DS918+](https://www.amazon.ca/Synology-NAS-DiskStation-4-bay-DDR3L/dp/B075N1Z9LT)
 * Expension 16GB [DDR3 1866 MHz PC3–14900](https://www.amazon.ca/-/fr/gp/product/B01LZ538E2/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
@@ -55,6 +65,9 @@ Au niveau des disques durs c'est vraiment juste une question de quantité d'espa
 
 ## Clients
 L'utilisation de Kodi à titre de client rend la chose plutôt aisée: tous ont alors une apparence, une méthode de navigation et un contenu similaire.  Kodi est compatible sous Linux, Android et bien d'autres plateformes.  Mon choix s'est arrêté sur l'Amazon Fire TV Stick 4K, principalement dû à une vente éclair à 50% du prix régulier.  Je dois admettre qu'il s'agit d'un appareil très discret et très performant.  J'ai cependant rencontré des latences par moment chose qui a été entièrement réglé par l'ajout d'adaptateurs Ethernet afin de câbler le périphérique à mon réseau local plutôt que d'utiliser mon WIFI.
+
+<img src="https://github.com/th0ma7/synology/blob/master/images/fireTV.jpg" width="250">
+<img src="https://github.com/th0ma7/synology/blob/master/images/fireTV-network.jpg" width="250">
 
 Je complète mon offre de service à l'aide d'un abonnement à ici.tou.tv conjointement à Netflix.  Pour la location vidéo j'utilise plutôt Cinéplex Store conjointement à ma Google Chromecast.
 
