@@ -1,20 +1,25 @@
 # Installation des dépendances
+Ajouter des canaux de distribution de paquets à partir des paramètres du Centre de paquets:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-parametres.png" width="400">
+
+Activer la disponibilité des paquets beta:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-beta.png" width="400">
 
 **Community Package Hub 0.3**
-* Name: `CPH`
-* Location: ` https://www.cphub.net`
+* Nom: `CPH`
+* Emplacement: ` https://www.cphub.net`
 
 Liste des paquets disponible:  https://www.cphub.net/?id=37
 
 **SynoCommunity**
 
 Ajouter la source de paquets:
-* Name: `SynoCommunity`
-* Location: `http://packages.synocommunity.com`
+* Nom: `SynoCommunity`
+* Emplacement: `http://packages.synocommunity.com`
 
 Liste des paquets disponible:  https://synocommunity.com/packages
 
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-add_source-synocommunity.png" width="600">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-sources.png" width="600">
 
 ## Entware
 Le paquet Entware permet d'installer un système de paqets parallèle utilisant la ligne de commande via l'outil opkg.  Avec ce système il nous sera ensuite possible d'installer d'autres paquets autrement non-disponibles.
