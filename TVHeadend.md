@@ -1,26 +1,39 @@
 # Installation des dépendances
-Ajouter la source de paquets:
-* http://packages.synocommunity.com
-* https://tvheadend.org/projects/tvheadend/wiki/Download
-* http://syno.dierkse.nl/
-* https://tvheadend.org/boards/5/topics/27780
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-icon.png" width="80">
 
-[[File:synology-PackageCenter-SynoCommunity-AddSource.png]]
+Ajouter des canaux de distribution de paquets à partir des paramètres du Centre de paquets:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-parametres.png" width="400">
+
+Activer la disponibilité des paquets beta:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-beta.png" width="400">
+
+**SynoCommunity**
+
+Ajouter la source de paquets:
+* Nom: `SynoCommunity`
+* Emplacement: `http://packages.synocommunity.com`
+
+Liste des paquets disponible:  https://synocommunity.com/packages
+
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-add_source-synocommunity.png" width="600">
 
 ## ffmpeg
-Une version plus récente que celle fournie par Synology et SynoCommunity pour installation manuelle se trouve ici:
+Il est possible d'utiliser la version par défaut de SynoCommunity.  Sinon une version plus récente est disponible ici:
 * https://github.com/th0ma7/synology/tree/master/packages
-Installer ffmpeg:
-<br>[[File:synology-PackageCenter-ffmpeg.png|350px]]
 
-# TVHeadend
+Installer ffmpeg:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-ffmpeg.png" width="400">
+
+## TVHeadend
 Une version plus récente que celle fournie par SynoCommunity pour installation manuelle se trouve ici:
 * https://github.com/th0ma7/synology/tree/master/packages
-Installer TVHeadend:
-<br>[[File:synology-PackageCenter-tvheadend.png|350px]]
 
+Installer TVHeadend:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-packagecenter-tvheadend.png" width="400">
+
+# Utilisation
 ## Démarrage / Arrêt : Manuel
-Via <tt>synoservice</tt>:'''
+En ligne de commande via <tt>synoservice</tt>:
 <pre>$ sudo synoservice --restart pkgctl-tvheadend</pre>
 ou si erreur de réception de signal dû au périphérique de capture DVB:
 <pre>$ sudo /opt/bin/hauppauge.sh reset</pre>
@@ -54,13 +67,14 @@ $ sudo tar -jcvf - \
 ### Sauvegarde : Automatique
 Un script pour automatiser les copies de sauvegardes est disponible ici:
 * https://raw.githubusercontent.com/th0ma7/synology/master/TVH-backup.sh
-Il suffit de l'installer dans le répertoire <tt>/opt/bin</tt>:
-<pre>
+
+Il suffit de l'installer dans le répertoire `/opt/bin`:
+```
 $ sudo wget https://raw.githubusercontent.com/th0ma7/synology/master/TVH-backup.sh -P /opt/bin
-</pre>
+```
 Ensuite créer une tâche de sauvegarde automatique:
-* Tâche: <tt>zap2xml</tt>
-* Utilisateur: <tt>root</tt>
+* Tâche: `zap2xml`
+* Utilisateur: `root`
 * Jours: Quotidienne
 * Début: 00:00
 * Fréquence: 12h
