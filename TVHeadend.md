@@ -96,7 +96,7 @@ Remettre en place la copie de sauvegarde:
 $ sudo tar -jxvf /volume1/backup/tvheadend/tvheadend-backup-20190804-2149.tar.bz2 -C /
 </pre>
 
-Télécharger la plus récente grille horaire:
+Télécharger la plus récente grille horaire via [zap2xml](https://github.com/th0ma7/synology/wiki/TVHeadend:-Guide-t%C3%A9l%C3%A9#zap2xmlpl):
 <pre>$ sudo su -s /bin/bash sc-tvheadend -c '~/bin/zap2xml.sh'</pre>
 
 ## Configuration Wizard
