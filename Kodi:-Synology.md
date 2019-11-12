@@ -1,5 +1,7 @@
+Cette page a pour but d'expliquer comment faire communiquer de façon sécuritaire l'application Kodi avec notre médiathèque de notre NAS Synology.
+
 # Synology: Compte d'accès `kodi`
-Sur le serveur synology créer un groupe <tt>media</tt> et un compte <tt>kodi</tt> afin de permettre et limiter les accès et que les clients Kodi soient en mesure d'accéder en lecture uniquement l'ensemble des médias de notre bibliothèque:
+Sur le NAS Synology créer un groupe <tt>media</tt> et un compte <tt>kodi</tt> afin de permettre tout en limitant les accès aux clients Kodi afin d'accéder en lecture uniquement à notre médiathèque:
 * Utilisateur: `kodi`
 * Mot de passe: `<passwd>`
 * Groupe: `media`
