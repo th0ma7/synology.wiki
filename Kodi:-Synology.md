@@ -1,22 +1,19 @@
 # Synology: Compte `kodi`
-Sur le serveur synology créer un groupe <tt>media</tt> et un compte <tt>kodi</tt> afin de permettre et limiter les accès tel que:
+Sur le serveur synology créer un groupe <tt>media</tt> et un compte <tt>kodi</tt> afin de permettre et limiter les accès et que les clients Kodi soient en mesure d'accéder en lecture uniquement l'ensemble des médias de notre bibliothèque:
 * Utilisateur: `kodi`
 * Mot de passe: `<passwd>`
 * Groupe: `media`
 
-Groupe `media`:
+Création du groupe `media`:
 <br>[[File:synology-groupe-media.png|400px]]&nbsp; &nbsp;[[File:synology-groupe-media-permissions.png|400px]]&nbsp; &nbsp;[[File:synology-groupe-media-quota.png|400px]]
 <br>[[File:synology-groupe-media-applications.png|400px]]&nbsp; &nbsp;[[File:synology-groupe-media-vitesse.png|400px]]&nbsp; &nbsp;[[File:synology-groupe-media-sommaire.png|400px]]
 
-<br>Compte `kodi`:
+Création du compte `kodi`:
 <br>[[File:synology-utilisateur-kodi.png|400px]]&nbsp; &nbsp;[[File:synology-utilisateur-kodi-groupe-media.png|400px]]&nbsp; &nbsp;[[File:synology-utilisateur-kodi-permissions.png|400px]]
 <br>[[File:synology-utilisateur-kodi-quota.png|400px]]&nbsp; &nbsp;[[File:synology-utilisateur-kodi-applications.png|400px]]&nbsp; &nbsp;[[File:synology-utilisateur-kodi-vitesse.png|400px]]
 <br>[[File:synology-utilisateur-kodi-sommaire.png|400px]]
 
 # Configuration
-
-Système -> Interface -> Région: French (Canada)
-
 Système -> Services -> Client SMB -> Groupe de Travail: `<netgroup>` (redémarrage requis)
 
 Système -> Services -> Météo -> Service d'informations météo: -> En obtenir d'avantage: OpenWeatherMap Extended
