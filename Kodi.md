@@ -55,14 +55,13 @@ Accéder aux paramètres de Kodi:
 Aller à la section `Interface`:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametre-interface.png" width="400">
 
-Vidéos musicales -> Retirer cet élément du menu principal
+Sous la rubrique `Habillage` puis `Configurer l'habillage...`
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametre-interface-habillage-configurer.png" width="400">
 
-Jeux -> Retirer cet élément du menu principal
-
-Radio -> Retirer cet élément du menu principal
-
-Système -> Interface -> Habillage -> Configurer l'habillage... -> Éléments du menu principal
+Désactiver les différents éléments non-requis afin d'épurer le menu principal:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametre-interface-habillage-configurer-elements_menus.png" width="400">
 * Vidéos musicales: `OFF`
+* Jeux: `OFF`
 * Radio: `OFF`
 * Vidéos: `OFF`
 * Favoris: `OFF`
