@@ -48,6 +48,25 @@ Dans l'onglet `Région` ajuster les paramètres suivants en fonction de vos beso
 
 <img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametre-interface-region_heure_langue.png" width="400">
 
+## Retrait des menus inutilisés
+Accéder aux paramètres de Kodi:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametres.png" width="200">
+
+Aller à la section `Interface`:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-parametre-interface.png" width="400">
+
+Vidéos musicales -> Retirer cet élément du menu principal
+
+Jeux -> Retirer cet élément du menu principal
+
+Radio -> Retirer cet élément du menu principal
+
+Système -> Interface -> Habillage -> Configurer l'habillage... -> Éléments du menu principal
+* Vidéos musicales: `OFF`
+* Radio: `OFF`
+* Vidéos: `OFF`
+* Favoris: `OFF`
+
 ## Informations Additionnelle: TV, Films et Musique
 
 Addiciels -> Fournisseurs d'informations -> Information sur le film -> Universal Movie Scraper
