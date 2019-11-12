@@ -160,7 +160,7 @@ cpan[4]> quit
 Télécharger le script perl <tt>zap2xml.pl</tt> et le déposer dans le compte <tt>sc-tvheadend</tt> à partir du site:
 * http://zap2xml.awardspace.info/
 
-'''NOTE:''' L'adresse exacte de téléchargement varie en fonction des révisions
+**NOTE:** L'adresse exacte de téléchargement (`?h=114b1dm`) varie en fonction des révisions
 ```
 $ sudo curl -o ~sc-tvheadend/bin/zap2xml.pl http://phatic.ml/?h=114b1dm
 $ sudo chmod 0755 ~sc-tvheadend/bin/zap2xml.pl
