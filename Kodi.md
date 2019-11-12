@@ -76,7 +76,7 @@ Système -> Services -> Météo ->  Paramètres -> Lieu 1: `<ma-ville>`
 ## Kodi Québec
 * https://github.com/dualB/DepotQuebec
 
-Via l'application "Downloader" aller à:
+Sur Amazon FireTV 4K via l'application "Downloader" aller à:
 * https://github.com/dualB/DepotQuebec
 -> Choisir: Desktop version (en bas à droite) -> Téléchargez le fichier .zip du dépôt en cliquant ici; -> Done
 
