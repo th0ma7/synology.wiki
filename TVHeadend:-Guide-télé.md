@@ -207,9 +207,9 @@ Via le panneau de configuration -> Planificateur de tâches, créer une tâche q
 * Fréquence: Toutes les 12 heures
 * Tâche: `sudo su -s /bin/bash sc-tvheadend -c '~/bin/zap2xml.sh'`
 
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-01.png" width="250">
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-02.png" width="250">
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-03.png" width="250">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-01.png" width="225">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-02.png" width="225">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-zap2xml-03.png" width="225">
 
 ## TVHeadend - Collecteur d'ÉPG
 
