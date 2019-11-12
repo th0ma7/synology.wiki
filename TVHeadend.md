@@ -78,9 +78,12 @@ Ensuite créer une tâche de sauvegarde automatique:
 * Jours: Quotidienne
 * Début: 00:00
 * Fréquence: 12h
-[[File:synology-DSM-zap2xml-01.png|400px]]
-&nbsp;[[File:synology-DSM-zap2xml-02.png|400px]]
-&nbsp;[[File:synology-DSM-zap2xml-03.png|400px]]
+* Tâche: `bash /opt/bin/TVH-backup.sh`
+
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-tvh_backup-01.png" width="225">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-tvh_backup-02.png" width="225">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-taskscheduler-tvh_backup-03.png" width="225">
+
 
 ### Récupération
 Arrêter <tt>tvheadend</tt>:
