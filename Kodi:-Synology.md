@@ -12,21 +12,21 @@ Aller sous la rubrique `groupe`:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-groupe-icon.png" width="80">
 
 Créer un groupe `media`:
-<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-01.png" width="225">
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-01.png" width="325">
 
 Auquel uniquement des permissions en lectures sont octroyées pour les répertoires relatifs à nos médias (vos répertoires personnels pourraient varier):
 * `/TV` : répertoire maître d'enregistrements pour TVHeadend
 * `/media` : répertoire maître où se trouve musique, photos et vidéos
 
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-02.png" width="225">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-02.png" width="325">
 
-Auquel aucune autre permission n'est accordée:
+Auquel aucun autre privilège n'est accordée:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-03.png" width="225">
 <img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-04.png" width="225">
 <img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-05.png" width="225">
 
 Récapitulatif:
-<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-06.png" width="225">
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-06.png" width="325">
 
 ## Compte `kodi`
 Accéder au panneau de configuration:
@@ -36,19 +36,27 @@ Aller sous la rubrique `utilisateur`:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-utilisateur-icon.png" width="80">
 
 Créer un utilisateur `kodi`:
-<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-01.png" width="225">
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-01.png" width="325">
 
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-02.png" width="225">
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-03.png" width="225">
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-04.png" width="225">
+Faisant partie uniquement des groupes:
+* `media`
+* `users`
+
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-02.png" width="325">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-03.png" width="325">
+
+Auquel aucun autre privilège n'est accordée:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-04.png" width="225">
 <img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-05.png" width="225">
 <img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-06.png" width="225">
-<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-07.png" width="225">
 
-# Configuration
+Récapitulatif:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-07.png" width="325">
+
+# Kodi: Configuration
+
+## Netgroup
 Système -> Services -> Client SMB -> Groupe de Travail: `<netgroup>` (redémarrage requis)
-
-Système -> Services -> Météo -> Service d'informations météo: -> En obtenir d'avantage: OpenWeatherMap Extended
 
 Système -> Gestionnaire de fichiers -> Ajouter une source -> Saisir un nom pour cette source de média. : `th0ma7-nas`
 * Parcourir -> Ajouter un emplacement réseau...
