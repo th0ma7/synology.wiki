@@ -1,3 +1,5 @@
+Cette page a pour but d'expliquer comment faire communiquer Kodi avec notre service de télé TVHeadend hébergé par notre NAS Synology.
+
 # Kodi: TVHeadend
 * http://kodi.wiki/view/Tvheadend
 
