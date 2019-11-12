@@ -69,6 +69,9 @@ Documentation:
 
 Se créer un compte à https://openweathermap.org/ et s'y générer une clé API (exemple: `efdd460c3e1853915a69d5f344d917e8`)
 
+
+Système -> Services -> Météo -> Service d'informations météo: -> En obtenir d'avantage: OpenWeatherMap Extended
+
 Système -> Services -> Météo ->  Paramètres -> API Key: `efdd460c3e1853915a69d5f344d917e8`
 
 Système -> Services -> Météo ->  Paramètres -> Lieu 1: `<ma-ville>`
