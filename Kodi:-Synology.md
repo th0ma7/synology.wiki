@@ -94,15 +94,3 @@ Musique -> Fichiers -> +Ajouter de la musique... -> Saisir un nom pour cette sou
 Images -> +Ajouter des images... -> Saisir un nom pour cette source de média. : `th0ma7-nas/media/photo`
 * Parcourir -> smb://th0ma7-nas/media -> photo -> Valider
 * Valider
-
-Vidéos musicales -> Retirer cet élément du menu principal
-
-Jeux -> Retirer cet élément du menu principal
-
-Radio -> Retirer cet élément du menu principal
-
-Système -> Interface -> Habillage -> Configurer l'habillage... -> Éléments du menu principal
-* Vidéos musicales: `OFF`
-* Radio: `OFF`
-* Vidéos: `OFF`
-* Favoris: `OFF`
