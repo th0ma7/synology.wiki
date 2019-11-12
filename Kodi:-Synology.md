@@ -1,17 +1,49 @@
-# Synology: Compte `kodi`
+# Synology: Compte d'accès `kodi`
 Sur le serveur synology créer un groupe <tt>media</tt> et un compte <tt>kodi</tt> afin de permettre et limiter les accès et que les clients Kodi soient en mesure d'accéder en lecture uniquement l'ensemble des médias de notre bibliothèque:
 * Utilisateur: `kodi`
 * Mot de passe: `<passwd>`
 * Groupe: `media`
 
-Création du groupe `media`:
-<br>[[File:synology-groupe-media.png|400px]]&nbsp; &nbsp;[[File:synology-groupe-media-permissions.png|400px]]&nbsp; &nbsp;[[File:synology-groupe-media-quota.png|400px]]
-<br>[[File:synology-groupe-media-applications.png|400px]]&nbsp; &nbsp;[[File:synology-groupe-media-vitesse.png|400px]]&nbsp; &nbsp;[[File:synology-groupe-media-sommaire.png|400px]]
+## Groupe `media`
+Accéder au panneau de configuration:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-icon.png" width="80">
 
-Création du compte `kodi`:
-<br>[[File:synology-utilisateur-kodi.png|400px]]&nbsp; &nbsp;[[File:synology-utilisateur-kodi-groupe-media.png|400px]]&nbsp; &nbsp;[[File:synology-utilisateur-kodi-permissions.png|400px]]
-<br>[[File:synology-utilisateur-kodi-quota.png|400px]]&nbsp; &nbsp;[[File:synology-utilisateur-kodi-applications.png|400px]]&nbsp; &nbsp;[[File:synology-utilisateur-kodi-vitesse.png|400px]]
-<br>[[File:synology-utilisateur-kodi-sommaire.png|400px]]
+Aller sous la rubrique `groupe`:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-groupe-icon.png" width="80">
+
+Créer un groupe `media`:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-01.png" width="225">
+
+Auquel uniquement des permissions en lectures sont octroyées pour les répertoires relatifs à nos médias (vos répertoires personnels pourraient varier):
+* `/TV` : répertoire maître d'enregistrements pour TVHeadend
+* `/media` : répertoire maître où se trouve musique, photos et vidéos
+
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-02.png" width="225">
+
+Auquel aucune autre permission n'est accordée:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-03.png" width="225">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-04.png" width="225">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-05.png" width="225">
+
+Récapitulatif:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-group-media-06.png" width="225">
+
+## Compte `kodi`
+Accéder au panneau de configuration:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-icon.png" width="80">
+
+Aller sous la rubrique `utilisateur`:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-utilisateur-icon.png" width="80">
+
+Créer un utilisateur `kodi`:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-01.png" width="225">
+
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-02.png" width="225">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-03.png" width="225">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-04.png" width="225">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-05.png" width="225">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-06.png" width="225">
+<img src="https://github.com/th0ma7/synology/blob/master/images/synology-configuration-user-kodi-07.png" width="225">
 
 # Configuration
 Système -> Services -> Client SMB -> Groupe de Travail: `<netgroup>` (redémarrage requis)
