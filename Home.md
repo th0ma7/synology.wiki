@@ -52,7 +52,7 @@ Pour ma solution désirée il m'est essentiel d'avoir la capacité d'enregistrer
 ## Serveur
 Il y a un peu plus d'un an j'ai fait le choix de ne pas renouveler mon PC et d'opter plutôt vers un NAS polyvalent permettant notamment de faire de la virtualisation.  Mon choix s'est arrêté sur le modèle DS918+, un bête permettant d'augmenter la mémoire jusqu'à 16GB et d'y greffer 2x NVMe afin de profiter pleinement d'optimisations I/O en lecture/écriture.  Pour une utilisation NAS plus commune je recommande les modèles DS218, DS218+, DS418, DS418play ou DS718+ avec un minimum de 2GB.  Optionnellement je recommande 4GB pour activer la fonctionnalité `Timeshift` de TVHeadend.
 
-Au niveau des disques durs c'est vraiment juste une question de quantité d'espace requis et de fenêtre d'opportunité.  L'écart de prix entre une taille et une autre est parfois dérisoire.  L'utilisation de 4x disques plutôt que deux permet un débit théorique plus élevé au détriment d'un calcul de parité (> % utilisation CPU).  Le choix de disques type "`NAS`" est un choix judicieux compte-tenu du type d'utilisation ciblé (ex: Western Digital WD Red).
+Au niveau des disques durs c'est vraiment juste une question de quantité d'espace requis et de fenêtre d'opportunité.  L'écart de prix entre une taille et une autre est parfois dérisoire.  L'utilisation de 4x disques plutôt que deux permet un débit théorique plus élevé au détriment d'un calcul de parité (> % utilisation CPU).  Le choix de disques type "`NAS`" est un choix judicieux compte-tenu de l'utilisation ciblé (ex: Western Digital WD Red).
 
 <img src="https://github.com/th0ma7/synology/blob/master/images/ds918.jpg" width="250">
 
