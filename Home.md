@@ -1,5 +1,7 @@
 # Projet
-Le projet consiste à être en mesure de se déconnecter des fournisseurs de câblodistribution classique.  Les requis sont:
+Le projet consiste à être en mesure de se déconnecter entièrement des fournisseurs de câblodistribution classique.  
+
+Les requis sont:
 * Capter les postes télé HD numériques via antennes (OTA)
 * Enregistrer et programmer des enregistrements avec un dépôt partagé unique
 * Mettre en veille la lecture en temps réel d'un poste télé en cours (i.e. pause/play)
