@@ -37,11 +37,11 @@ Télécharger le client:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-downloader-kodiweb-download-android-armv7a32bit-download.png" width="250">
 
 Sélectionner `INSTALLER` (à noter que le texte d'information est quasi invisible blanc-sur-blanc):
-<br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-kodi-install-01.png" width="250">
-&nbsp;<img src="https://github.com/th0ma7/synology/blob/master/images/firetv-kodi-install-02.png" width="250">
-&nbsp;<img src="https://github.com/th0ma7/synology/blob/master/images/firetv-kodi-install-03.png" width="250">
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-kodi-install-01.png" width="200">
+&nbsp;<img src="https://github.com/th0ma7/synology/blob/master/images/firetv-kodi-install-02.png" width="200">
+&nbsp;<img src="https://github.com/th0ma7/synology/blob/master/images/firetv-kodi-install-03.png" width="200">
 
-Ensuite on peut effacer le fichier d'installation puisque maintenant inutile:
+In nous est ensuite offert d'effacer le fichier d'installation maintenant inutile:
 <br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-kodi-install-04.png" width="250">
 &nbsp;<img src="https://github.com/th0ma7/synology/blob/master/images/firetv-kodi-install-05.png" width="250">
 
