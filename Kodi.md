@@ -2,10 +2,51 @@
 * https://kodi.wiki/view/Main_Page
 
 # Client: Amazon FireTV 4K
-Via le client "Downloader" accéder à l'URL de kodi:
+
+## Préparation
+<br>Via le menu principal:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-menu.png" width="450">
+
+Accéder à la section `Paramètres` / `Ma Fire TV`:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-menu-parametres.png" width="150">
+&nbsp;<img src="https://github.com/th0ma7/synology/blob/master/images/firetv-menu-parametres-mafiretv.png" width="150">
+
+Accéder à la section `Options pour développeurs`:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-parametres-mafiretv-optiondev.png" width="450">
+
+Activer le `Débuggage ADB` et `Installation de sources inconnues`:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-parametres-mafiretv-optiondev-adb.png" width="200">
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-parametres-mafiretv-optiondev-sources.png" width="200">
+
+## Installation
+
+Installer/Démarrer le client "Downloader" et accéder à l'URL de kodi:
 * https://kodi.tv/download
 
-Télécharger la version "ARMv7a-32bit" du client Android.
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-downloader.png" width="200">
+&nbsp;
+<img src="https://github.com/th0ma7/synology/blob/master/images/firetv-downloader-kodiweb-download.png" width="450">
+
+Sélectionner le client Android:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-downloader-kodiweb-download-androidrobot.png" width="150">
+
+Sélectionner la version ARMv7a 32-bit:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-downloader-kodiweb-download-android-armv7a32bit.png" width="450">
+
+Télécharger le client:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-downloader-kodiweb-download-android-armv7a32bit-download.png" width="250">
+
+Sélectionner `INSTALLER` (à noter que le texte d'information est quasi invisible blanc-sur-blanc):
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-kodi-install-01.png" width="250">
+&nbsp;<img src="https://github.com/th0ma7/synology/blob/master/images/firetv-kodi-install-02.png" width="250">
+&nbsp;<img src="https://github.com/th0ma7/synology/blob/master/images/firetv-kodi-install-03.png" width="250">
+
+Ensuite on peut effacer le fichier d'installation puisque maintenant inutile:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/firetv-kodi-install-04.png" width="250">
+&nbsp;<img src="https://github.com/th0ma7/synology/blob/master/images/firetv-kodi-install-05.png" width="250">
+
+Il est ensuite possible de démarrer Kodi:
+<br><img src="https://github.com/th0ma7/synology/blob/master/images/kodi-start-firstrun.png" width="450">
 
 # Client: Ubuntu
 ## Installation standard
